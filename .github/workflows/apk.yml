@@ -492,39 +492,6 @@ jobs:
             --clobber \
             out/*.apk
 
-      - name: Upload to Telegram (CI channel + optional main channel)
-        env:
-          TELEGRAM_API_ID:       ${{ secrets.TELEGRAM_API_ID }}
-          TELEGRAM_API_HASH:     ${{ secrets.TELEGRAM_API_HASH }}
-          TELEGRAM_BOT_TOKEN:    ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_MAIN_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
-          TELEGRAM_CI_CHANNEL:   ${{ vars.TELEGRAM_CI_CHANNEL || vars.TELEGRAM_CHANNEL }}
-          MTPROTO_SESSION:       ${{ secrets.MTPROTO_SESSION }}
-          GH_VARS_TOKEN:         ${{ secrets.GH_VARS_TOKEN }}
-          PRE_RELEASE:           ${{ inputs.prerelease }}
-          RICH_POST:             ${{ (inputs.prerelease == true || inputs.prerelease == 'true') && '0' || '1' }}
-          RELEASE_COVER_URL:     ${{ inputs.release_cover_url }}
-          GH_TOKEN:              ${{ github.token }}
-          LAST_BUILD_SHA:        ${{ vars.LAST_BUILD_SHA }}
-          INPUT_MODE:            ${{ inputs.mode }}
-        run: |
-          # Tags for the compare link. The release step is skipped for pre-releases,
-          # so use the commit SHA as the diff endpoint (the tag never exists on GitHub).
-          if [ -z "${RELEASE_TAG:-}" ]; then
-            # Pre-release diffs start at the previous build (pre-release or stable), not the last stable tag.
-            export PREV_RELEASE_TAG="$LAST_BUILD_SHA"
-            if [ -z "$PREV_RELEASE_TAG" ]; then
-              export PREV_RELEASE_TAG=$(gh release list --exclude-pre-releases --limit 1 --json tagName -q '.[0].tagName' 2>/dev/null || echo "")
-            fi
-            export RELEASE_TAG="$GITHUB_SHA"
-          fi
-          # CI channel always. Main channel only for stable release+tg.
-          if [ "$INPUT_MODE" = 'release+tg' ] && [ "$PRE_RELEASE" != 'true' ]; then
-            cargo entiny release-send out
-          else
-            cargo entiny release-send out --ci-only
-          fi
-
       - name: Publish changelog to website
         continue-on-error: true
         if: ${{ inputs.prerelease != true && inputs.prerelease != 'true' }}
