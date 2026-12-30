@@ -3976,3 +3976,8 @@ message = "Avoid full account saves when resetting push registration."
 author = "shelt33r shelt33r@users.noreply.github.com"
 date = "2026-12-31T01:10:24+03:00"
 message = "Fix rewrite account and dialog scope in ChatActivityEnterView."
+
+[patches."settings/hide-gift-market.patch"]
+author = "shelt33r shelt33r@users.noreply.github.com"
+date = "2026-12-31T01:41:55+03:00"
+message = "Hide the Gift Market row from Settings."
