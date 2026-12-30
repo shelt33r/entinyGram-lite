@@ -3971,3 +3971,8 @@ message = "Give the delete effect a nonzero bitmap when the removed row has no s
 author = "Graveyard9988 Graveyard9988@users.noreply.github.com"
 date = "2026-12-30T08:58:30Z"
 message = "Avoid full account saves when resetting push registration."
+
+[patches."translation/fix-ai-always-rewrite-scope.patch"]
+author = "shelt33r shelt33r@users.noreply.github.com"
+date = "2026-12-31T01:10:24+03:00"
+message = "Fix rewrite account and dialog scope in ChatActivityEnterView."

@@ -1,0 +1,22 @@
+diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
+index 1da58236fa..db3f7eb831 100644
+--- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
++++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
+@@ -9983,6 +9983,8 @@ public class ChatActivityEnterView extends FrameLayout implements
+             aiFx.setHold(true);
+             aiFx.setBusy(true);
+         }
++        final int rewriteAccount = currentAccount;
++        final long rewriteDialog = aiDialogId();
+         final CharSequence src = new SpannableStringBuilder(ed);
+         aiReqId = AiAlways.request(currentAccount, src, setting, (result, err) -> {
+             aiReqId = -1;
+@@ -10010,7 +10012,7 @@ public class ChatActivityEnterView extends FrameLayout implements
+                 }
+                 aiSendRunnable = null;
+                 if (currentAccount != rewriteAccount || aiDialogId() != rewriteDialog || !TextUtils.equals(result, messageEditText == null ? null : messageEditText.getText())) {
+-                    aiAlwaysCancel();
++                    aiAlwaysCancel(false);
+                     return;
+                 }
+                 aiBusy = false;
