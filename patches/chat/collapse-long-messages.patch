@@ -64,7 +64,7 @@ index 3918f6a4a5..a10a9d08cf 100644
      public boolean inu_isWide() {
          return desu.inugram.helpers.chat.WidePostLayout.isWide(this);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
-index d77299280d..3868c4c9b6 100644
+index ac44327f8f..0953140a95 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
 @@ -5053,6 +5053,9 @@ public class ChatMessageCell extends BaseCell implements SeekBar.SeekBarDelegate
@@ -86,10 +86,10 @@ index d77299280d..3868c4c9b6 100644
              final boolean hadQuoteHighlight = quoteHighlight == null || !quoteHighlight.done();
              if (quoteHighlight == null || quoteHighlight.todo || quoteHighlight.poll || quoteHighlight.id != messageObject.getId() || quoteHighlight.start != start || quoteHighlight.end != end) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 7d45890d35..14c9cf8dc3 100644
+index 1b9afb685e..d84dfd9a1d 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -18835,6 +18835,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -18814,6 +18814,7 @@ public class ChatActivity extends BaseFragment implements
      }
  
      private int getScrollOffsetForMessage(MessageObject object) {
@@ -97,7 +97,7 @@ index 7d45890d35..14c9cf8dc3 100644
          return getScrollOffsetForMessage(getHeightForMessage(object, !TextUtils.isEmpty(highlightMessageQuote))) - scrollOffsetForQuote(object);
      }
      private int getScrollOffsetForMessage(int messageHeight) {
-@@ -42438,7 +42439,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -42348,7 +42349,7 @@ public class ChatActivity extends BaseFragment implements
          return msg;
      }
  

@@ -20,7 +20,7 @@ index 1e06a57f99..7ee629f32c 100644
          public String quick_reply_shortcut;
          @Deprecated // use SendMessageChatArguments
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
-index 4a05259b08..e8e7942e3f 100644
+index a75190827f..5f1e0e3eca 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
 @@ -8282,6 +8282,14 @@ public class ChatActivityEnterView extends FrameLayout implements

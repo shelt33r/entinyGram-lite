@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ArticleViewer.java b/TMessagesProj/src/main/java/org/telegram/ui/ArticleViewer.java
-index b96569fbd7..b71b5f35d7 100644
+index 1d91b800cd..acd101ac1a 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ArticleViewer.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ArticleViewer.java
 @@ -15146,6 +15146,9 @@ public class ArticleViewer extends IArticleViewer implements NotificationCenter.

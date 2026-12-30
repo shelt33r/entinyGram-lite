@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/AboutLinkCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/AboutLinkCell.java
-index d039369f90..e21692bdec 100644
+index b2aea887e5..e8e18c59ef 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/AboutLinkCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/AboutLinkCell.java
 @@ -226,6 +226,10 @@ public class AboutLinkCell extends FrameLayout implements Theme.Colorable {

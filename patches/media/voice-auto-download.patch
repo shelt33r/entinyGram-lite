@@ -88,7 +88,7 @@ index e3fd033f37..e7787c125c 100644
          }
          ArrayList<DownloadObject> queue;
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java b/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
-index bb8218eaae..bbdc1f980d 100644
+index 88ea60ac84..82f83ad363 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
 @@ -3066,6 +3066,9 @@ public class MediaController implements AudioManager.OnAudioFocusChangeListener,
@@ -102,7 +102,7 @@ index bb8218eaae..bbdc1f980d 100644
          if (nextAudio.messageOwner.attachPath != null && nextAudio.messageOwner.attachPath.length() > 0) {
              file = new File(nextAudio.messageOwner.attachPath);
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java b/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
-index 0d400ef114..4d0930f47d 100644
+index 7c25a64fe3..dd4a50fd47 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
 @@ -5805,7 +5805,7 @@ public class NotificationsController extends BaseController implements Notificat

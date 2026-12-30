@@ -1,8 +1,8 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 836f237cb9..f998302f78 100644
+index c65e6e4c04..17c104c045 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -2568,6 +2568,19 @@ public class ChatActivity extends BaseFragment implements
+@@ -2567,6 +2567,19 @@ public class ChatActivity extends BaseFragment implements
              return messagePreviewParams != null && messagePreviewParams.forwardMessages != null && !messagePreviewParams.forwardMessages.messages.isEmpty();
          }
  
@@ -23,7 +23,7 @@ index 836f237cb9..f998302f78 100644
          public void onKeyboardRequested() {
              checkAdjustResize();
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
-index fe24b8c7cb..c3c5529d9b 100644
+index e44a4cacef..1da58236fa 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
 @@ -309,6 +309,8 @@ public class ChatActivityEnterView extends FrameLayout implements
@@ -59,7 +59,7 @@ index fe24b8c7cb..c3c5529d9b 100644
                          messageEditText.setText("");
                      }
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
-index 081dbef779..4b271ff26b 100644
+index 9af2be0553..1aea89f8dd 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
 @@ -2572,7 +2572,7 @@ public class ShareAlert extends BottomSheet implements NotificationCenter.Notifi

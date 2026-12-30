@@ -119,7 +119,7 @@ index 972d25d67a..17ed967f2a 100644
                      options.add(
                              topic.pinned ? R.drawable.msg_unpin : R.drawable.msg_pin,
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/TopicsFragment.java b/TMessagesProj/src/main/java/org/telegram/ui/TopicsFragment.java
-index 888325a4cb..eb63a37b68 100644
+index 1408931b11..0adb555d95 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/TopicsFragment.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/TopicsFragment.java
 @@ -140,6 +140,8 @@ import org.telegram.ui.Components.chat.ViewPositionWatcher;

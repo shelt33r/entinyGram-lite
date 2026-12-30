@@ -13,10 +13,10 @@ index 8426a78387..71abc648d8 100644
      }
  
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 07a0df6781..1792623d87 100644
+index d06718cdce..3faa9b6154 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -27070,6 +27070,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -27065,6 +27065,7 @@ public class ChatActivity extends BaseFragment implements
          } else if (id == NotificationCenter.joinedGroup) {
              final long chatId = (long) args[0];
              if (getDialogId() != -chatId || currentChat == null) return;
@@ -24,7 +24,7 @@ index 07a0df6781..1792623d87 100644
  
              final boolean admin = currentChat.admin_rights != null;
              final boolean owner = currentChat.creator;
-@@ -43933,6 +43934,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -43928,6 +43929,7 @@ public class ChatActivity extends BaseFragment implements
                          getNotificationCenter().postNotificationName(NotificationCenter.channelRecommendationsLoaded, cell.channelRecommendationsCell.chatId);
                      }
                      getMessagesController().addUserToChat(chat.id, getUserConfig().getCurrentUser(), 0, null, ChatActivity.this, () -> {
@@ -171,10 +171,10 @@ index 4b1ab09dcc..2ce7a1a819 100644
                      });
                  });
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/LaunchActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/LaunchActivity.java
-index dd3e6b1f3b..b7c10239d0 100644
+index c649a5bf5b..9bffdd5c40 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/LaunchActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/LaunchActivity.java
-@@ -5385,6 +5385,7 @@ public class LaunchActivity extends BasePermissionsActivity implements INavigati
+@@ -5380,6 +5380,7 @@ public class LaunchActivity extends BasePermissionsActivity implements INavigati
                                              ChatActivity fragment = new ChatActivity(args);
                                              NotificationCenter.getInstance(intentAccount).postNotificationName(NotificationCenter.closeChats);
                                              getActionBarLayout().presentFragment(fragment, false, true, true, false);

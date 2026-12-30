@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/AndroidUtilities.java b/TMessagesProj/src/main/java/org/telegram/messenger/AndroidUtilities.java
-index 001888d376..c212966e24 100644
+index c34676bf14..69ed148a19 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/AndroidUtilities.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/AndroidUtilities.java
 @@ -4325,7 +4325,7 @@ public class AndroidUtilities {
@@ -86,7 +86,7 @@ index 42e6da3a08..a1ce1e66bb 100644
              return;
          }
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
-index 25a1dd719f..e89e2faa58 100644
+index b652217032..fdbca5271d 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
 @@ -2002,6 +2002,11 @@ public class ChatMessageCell extends BaseCell implements SeekBar.SeekBarDelegate
@@ -155,7 +155,7 @@ index 100a726e64..af0956147e 100644
          setChecked(false, false);
          imageReceiver.setParentView(this);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatAvatarContainer.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatAvatarContainer.java
-index 13606e9e85..36978f06f5 100644
+index b1ace1ecbe..641a4a7d0b 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatAvatarContainer.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatAvatarContainer.java
 @@ -180,6 +180,9 @@ public class ChatAvatarContainer extends FrameLayout implements FactorAnimator.T
@@ -201,7 +201,7 @@ index 8da2ae7792..fa57fff17b 100644
  
          itemAnimator = new DefaultItemAnimator();
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java b/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java
-index d998cabdac..a2fa59513a 100644
+index c45a0bab21..c80052a2cf 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java
 @@ -4831,7 +4831,7 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
@@ -214,7 +214,7 @@ index d998cabdac..a2fa59513a 100644
          leftImage.setCurrentAccount(currentAccount);
          rightImage.setCurrentAccount(currentAccount);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Stories/PeerStoriesView.java b/TMessagesProj/src/main/java/org/telegram/ui/Stories/PeerStoriesView.java
-index e528617502..7eeb7b9587 100644
+index bc6d3ba3c1..de164d2600 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Stories/PeerStoriesView.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Stories/PeerStoriesView.java
 @@ -6287,6 +6287,9 @@ public class PeerStoriesView extends SizeNotifierFrameLayout implements Notifica
@@ -228,7 +228,7 @@ index e528617502..7eeb7b9587 100644
          emojiAnimationsOverlay.setAccount(currentAccount);
          if (reactionsContainerLayout != null) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Stories/StoryViewer.java b/TMessagesProj/src/main/java/org/telegram/ui/Stories/StoryViewer.java
-index 73ef81e482..8950224182 100644
+index 29c8497a45..892fe203e2 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Stories/StoryViewer.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Stories/StoryViewer.java
 @@ -309,8 +309,12 @@ public class StoryViewer implements NotificationCenter.NotificationCenterDelegat

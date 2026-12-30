@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
-index 2f536f395c..3f1e957115 100644
+index 2d7b9ca418..a42ba1f64d 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
 @@ -2550,6 +2550,10 @@ public class ShareAlert extends BottomSheet implements NotificationCenter.Notifi

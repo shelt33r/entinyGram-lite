@@ -12,7 +12,7 @@ index 679fb6ec5d..e0693da926 100644
              if (deletedQuickRepliesMessagesFinal != null) {
                  for (int a = 0, size = deletedQuickRepliesMessagesFinal.size(); a < size; a++) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java b/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
-index 4d0930f47d..f1610bc0b5 100644
+index dd4a50fd47..341b8722ad 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
 @@ -662,6 +662,10 @@ public class NotificationsController extends BaseController implements Notificat

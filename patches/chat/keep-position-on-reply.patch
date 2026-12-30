@@ -1,8 +1,8 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 9ffc20022d..5dfe27ca6c 100644
+index 5dffef741a..088a06c019 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -28381,6 +28381,10 @@ public class ChatActivity extends BaseFragment implements
+@@ -28345,6 +28345,10 @@ public class ChatActivity extends BaseFragment implements
                      needAnimateToMessage = obj;
                  }
                  if (obj.isOut() && obj.wasJustSent) {
@@ -13,7 +13,7 @@ index 9ffc20022d..5dfe27ca6c 100644
                      scrollToLastMessage(true, false);
                      return;
                  }
-@@ -28652,7 +28656,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -28616,7 +28620,7 @@ public class ChatActivity extends BaseFragment implements
                      minDate[0] = obj.messageOwner.date;
                  }
  

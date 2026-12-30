@@ -58,7 +58,7 @@ index 40164fadd6..55fd2997fa 100644
                  changeRecipientView.setOnClickListener(view -> selectAnotherChat(true));
                  changeRecipientView.setTextAndIcon(LocaleController.getString(R.string.ChangeRecipient), R.drawable.msg_forward_replace);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/iv/RichEditor.java b/TMessagesProj/src/main/java/org/telegram/ui/iv/RichEditor.java
-index ac7c02753d..a7701d2132 100644
+index a4d8ea92a4..585d56b0dd 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/iv/RichEditor.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/iv/RichEditor.java
 @@ -285,6 +285,8 @@ public class RichEditor extends BaseFragment implements NotificationCenter.Notif

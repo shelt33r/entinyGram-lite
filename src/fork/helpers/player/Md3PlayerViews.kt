@@ -112,9 +112,9 @@ private class Md3WaveState(private val maxAmplitude: Float, private val settleEp
         view.removeCallbacks(waveFrame)
         if (forceHighRate || targetAmp != amplitude) {
             view.postInvalidateOnAnimation()
-        } else if (amplitude > 0f && view.isShown) {
-            // entiny: steady wave runs at ~30 fps and pauses when scrolled off-screen; onDraw resumes it
-            view.postDelayed(waveFrame, 33)
+        } else if (amplitude > 0f && view.windowVisibility == View.VISIBLE && view.isShown) {
+            // entiny: steady wave runs at ~15 fps and pauses when off-screen or window hidden; onDraw resumes it
+            view.postDelayed(waveFrame, 66)
         } else {
             lastFrame = 0L
         }

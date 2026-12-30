@@ -60,7 +60,6 @@ import desu.inugram.helpers.archive.ArchiveCache
 import desu.inugram.helpers.archive.ArchiveFiles
 import desu.inugram.helpers.archive.BurnHelper
 import desu.inugram.helpers.chat.BlockedMessagesHelper
-import desu.inugram.helpers.feed.FeedController
 import desu.inugram.helpers.chat.BookmarksHelper
 import desu.inugram.helpers.chat.ReadTimeHelper
 import desu.inugram.helpers.chat.SelfReactionWipeHelper
@@ -164,7 +163,6 @@ object InuHooks {
         ReadTimeHelper.resetSlot(account)
         UserInfoSaverHelper.resetSlot(account)
         BlockedMessagesHelper.resetSlot(account)
-        FeedController.resetSlot(account)
         DialogEntriesHelper.resetSlot(account)
         ArchiveFiles.resetSlot(account)
         TypingSpoofHelper.resetSlot(account)

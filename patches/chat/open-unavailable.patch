@@ -11,7 +11,7 @@ index e0693da926..e6a1bb9cec 100644
              TLGen_RestrictionReason reason = reasons.get(a);
              if (ignoreRestrictionReasons != null && ignoreRestrictionReasons.contains(reason.reason)) continue;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
-index 37dea36954..f82b7dc4fc 100644
+index e0a0670c8f..380aead445 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 @@ -11768,7 +11768,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.

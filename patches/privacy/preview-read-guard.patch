@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java b/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
-index 7a3b3cd050..762d16e513 100644
+index 8d2b6d2929..a866f8a9b3 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
 @@ -1189,6 +1189,7 @@ public class MediaController implements AudioManager.OnAudioFocusChangeListener,
@@ -60,10 +60,10 @@ index 7a3b3cd050..762d16e513 100644
          lastSaveTime = 0;
          playMusicAgain = false;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index a5c1270491..a5ed697ea8 100644
+index 3ebf7520a2..ed7a705c0c 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -23052,7 +23052,9 @@ public class ChatActivity extends BaseFragment implements
+@@ -23025,7 +23025,9 @@ public class ChatActivity extends BaseFragment implements
  
              resumeDelayedFragmentAnimation();
              MessageObject messageObject = messArr.get(0);
@@ -74,7 +74,7 @@ index a5c1270491..a5ed697ea8 100644
              AndroidUtilities.cancelRunOnUIThread(fragmentTransitionRunnable);
              fragmentTransitionRunnable.run();
              return;
-@@ -32798,7 +32800,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -32746,7 +32748,7 @@ public class ChatActivity extends BaseFragment implements
              for (int a = 0; a < count; a++) {
                  View view = chatListView.getChildAt(a);
                  final MessageObject message = ChatCells.getMessageObject(view);

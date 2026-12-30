@@ -1,8 +1,8 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 842a8275ca..9ffc20022d 100644
+index be938f9c18..5dffef741a 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -5861,6 +5861,12 @@ public class ChatActivity extends BaseFragment implements
+@@ -5852,6 +5852,12 @@ public class ChatActivity extends BaseFragment implements
              protected void dispatchDraw(Canvas canvas) {
                  drawLaterRoundProgressCell = null;
                  invalidated = false;
@@ -15,7 +15,7 @@ index 842a8275ca..9ffc20022d 100644
  
                  canvas.save();
                  if ((fragmentTransition == null || (fromPullingDownTransition && !toPullingDownTransition)) && !isInsideContainer) {
-@@ -6769,6 +6775,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -6760,6 +6766,7 @@ public class ChatActivity extends BaseFragment implements
          chatListView.setInstantClick(true);
          chatListView.setDisableHighlightState(true);
          chatListView.setTag(1);
@@ -23,7 +23,7 @@ index 842a8275ca..9ffc20022d 100644
          chatListView.setVerticalScrollBarEnabled(!SharedConfig.chatBlurEnabled());
          chatListView.setAdapter(chatAdapter = new ChatActivityAdapter(context));
          chatListView.setClipToPadding(false);
-@@ -19788,8 +19795,18 @@ public class ChatActivity extends BaseFragment implements
+@@ -19766,8 +19773,18 @@ public class ChatActivity extends BaseFragment implements
              super.onDraw(canvas);
          }
  

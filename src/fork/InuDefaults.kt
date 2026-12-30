@@ -26,10 +26,7 @@ object InuDefaults {
         "disable_rounding",
         "disable_swipe_to_hide_general_topic",
         "disable_telemetry",
-        "engine_telegram_mirror",
         "event_log_char_diff",
-        "feed_mark_read_on_scroll",
-        "feed_unread_counter",
         "formatting_popup",
         "forward_pro_album",
         "forward_pro_caption",
@@ -85,7 +82,6 @@ object InuDefaults {
         "show_mutual_contact_in_chats",
         "show_online_indicator",
         "show_profile_reg_date",
-        "show_seconds",
         "sort_albums_by_size",
         "strip_tracking_params",
         "strip_tracking_params_on_paste",
@@ -93,8 +89,6 @@ object InuDefaults {
         "translate_auto_detect_lang",
         "translate_auto_fallback",
         "translate_web_previews",
-        "updates_enabled",
-        "weather_use_current_location",
         "web_preview_replacements_enabled",
     )
 

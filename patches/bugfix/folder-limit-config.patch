@@ -24,7 +24,7 @@ index e563a5dbf5..014daa0c69 100644
              }
              return count;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/FiltersSetupActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/FiltersSetupActivity.java
-index 18b2d96bc4..eb565df8cf 100644
+index 069df0c46a..1daadddb3c 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/FiltersSetupActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/FiltersSetupActivity.java
 @@ -659,7 +659,7 @@ public class FiltersSetupActivity extends BaseFragment implements NotificationCe

@@ -718,11 +718,6 @@ object DrawerHelper {
                 close()
             }
 
-            ITEM_NEWS -> {
-                nav.presentFragment(desu.inugram.helpers.feed.FeedHelper.openFeed(false))
-                close()
-            }
-
             ITEM_ARCHIVE -> {
                 nav.presentFragment(DialogsActivity(archiveArgs()))
                 close()

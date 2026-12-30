@@ -1,8 +1,8 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/voip/VoIPService.java b/TMessagesProj/src/main/java/org/telegram/messenger/voip/VoIPService.java
-index 08c89b9131..2b6c65f438 100755
+index 9decda6133..d99340b934 100755
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/voip/VoIPService.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/voip/VoIPService.java
-@@ -796,8 +796,8 @@ public class VoIPService extends Service implements SensorEventListener, AudioMa
+@@ -791,8 +791,8 @@ public class VoIPService extends Service implements SensorEventListener, AudioMa
  		}
  
  		synchronized public void swap() {
@@ -13,7 +13,7 @@ index 08c89b9131..2b6c65f438 100755
  				background = null;
  			}
  		}
-@@ -4059,10 +4059,22 @@ public class VoIPService extends Service implements SensorEventListener, AudioMa
+@@ -4054,10 +4054,22 @@ public class VoIPService extends Service implements SensorEventListener, AudioMa
  
  	public void switchToSpeaker() {
  		AndroidUtilities.runOnUIThread(() -> {
@@ -38,7 +38,7 @@ index 08c89b9131..2b6c65f438 100755
  			vam.setSpeakerphoneOn(true);
  			vam.isBluetoothAndSpeakerOnAsync((isBluetoothOn, isSpeakerOn) -> {
  				updateOutputGainControlState();
-@@ -4119,6 +4131,16 @@ public class VoIPService extends Service implements SensorEventListener, AudioMa
+@@ -4114,6 +4126,16 @@ public class VoIPService extends Service implements SensorEventListener, AudioMa
  				systemCallConnection.setAudioRoute(systemCallConnection.getCallAudioState().getRoute() == CallAudioState.ROUTE_BLUETOOTH ? CallAudioState.ROUTE_WIRED_OR_EARPIECE : CallAudioState.ROUTE_BLUETOOTH);
  			}
  		} else if (audioConfigured && !USE_CONNECTION_SERVICE) {

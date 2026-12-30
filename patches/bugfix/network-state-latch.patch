@@ -1,8 +1,8 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/ApplicationLoader.java b/TMessagesProj/src/main/java/org/telegram/messenger/ApplicationLoader.java
-index 5655dd4df3..367bae736f 100644
+index b81e00a332..f45a1b5891 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/ApplicationLoader.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/ApplicationLoader.java
-@@ -63,6 +63,7 @@ public class ApplicationLoader extends Application {
+@@ -58,6 +58,7 @@ public class ApplicationLoader extends Application {
      @SuppressLint("StaticFieldLeak")
      public static volatile Context applicationContext;
      public static volatile NetworkInfo currentNetworkInfo;
@@ -10,7 +10,7 @@ index 5655dd4df3..367bae736f 100644
      public static volatile Handler applicationHandler;
  
      private static ConnectivityManager connectivityManager;
-@@ -227,6 +228,8 @@ public class ApplicationLoader extends Application {
+@@ -222,6 +223,8 @@ public class ApplicationLoader extends Application {
  
                      }
  
@@ -19,7 +19,7 @@ index 5655dd4df3..367bae736f 100644
                      boolean isSlow = isConnectionSlow();
                      for (int a = 0; a < UserConfig.MAX_ACCOUNT_COUNT; a++) {
                          ConnectionsManager.getInstance(a).checkConnection();
-@@ -236,6 +239,24 @@ public class ApplicationLoader extends Application {
+@@ -231,6 +234,24 @@ public class ApplicationLoader extends Application {
              };
              IntentFilter filter = new IntentFilter(ConnectivityManager.CONNECTIVITY_ACTION);
              ApplicationLoader.applicationContext.registerReceiver(networkStateReceiver, filter);

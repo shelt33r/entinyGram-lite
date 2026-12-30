@@ -84,7 +84,7 @@ index d69a42279b..5f7de919a4 100644
          }
          int remote = anythingChanged ? 1 : 2;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/FilterTabsView.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/FilterTabsView.java
-index 3b4245729f..8fc40e61e5 100644
+index c442b5aaac..c258c1a018 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/FilterTabsView.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/FilterTabsView.java
 @@ -1935,6 +1935,9 @@ public class FilterTabsView extends FrameLayout {
@@ -120,7 +120,7 @@ index 3ebdb0c008..79f9cc1469 100644
              }
              return count;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/Premium/LimitReachedBottomSheet.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/Premium/LimitReachedBottomSheet.java
-index c82b918436..8286838462 100644
+index f2e4621c43..c0499e4c92 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/Premium/LimitReachedBottomSheet.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/Premium/LimitReachedBottomSheet.java
 @@ -195,6 +195,12 @@ public class LimitReachedBottomSheet extends BottomSheetWithRecyclerListView imp
@@ -188,7 +188,7 @@ index 961b315599..2d1514b327 100644
                  }
                  ConnectionsManager.getInstance(UserConfig.selectedAccount).sendRequest(req, (response, error) -> {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
-index b1371d7591..edd4c05bfd 100644
+index 1a9ab3833a..f8db899143 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 @@ -3857,7 +3857,8 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
@@ -201,7 +201,7 @@ index b1371d7591..edd4c05bfd 100644
                              if (hasShare) {
                                  for (int i = 0; i < filter.alwaysShow.size(); ++i) {
                                      long did = filter.alwaysShow.get(i);
-@@ -9209,7 +9210,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -9208,7 +9209,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
              }
              int maxPinnedCount;
              if (containsFilter && filter != null) {
@@ -210,7 +210,7 @@ index b1371d7591..edd4c05bfd 100644
              } else if (folderId != 0 || filter != null) {
                  if (getUserConfig().isPremium()) {
                      maxPinnedCount = getMessagesController().maxFolderPinnedDialogsCountPremium;
-@@ -9950,7 +9951,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -9949,7 +9950,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
              }
              int maxPinnedCount;
              if (containsFilter && filter != null) {
@@ -401,7 +401,7 @@ index 3c6c567a5d..57110e3e4a 100644
              for (int i = 0; i < filter.alwaysShow.size(); ++i) {
                  long did = filter.alwaysShow.get(i);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/FiltersSetupActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/FiltersSetupActivity.java
-index eb565df8cf..aaf5da3da8 100644
+index 1daadddb3c..2c3c55b196 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/FiltersSetupActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/FiltersSetupActivity.java
 @@ -489,7 +489,7 @@ public class FiltersSetupActivity extends BaseFragment implements NotificationCe

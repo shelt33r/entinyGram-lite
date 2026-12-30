@@ -108,7 +108,7 @@ index 119f32bd95..5ba268d0a0 100644
              imageView.setAnimatedEmojiDrawable(null);
              ForumBubbleDrawable forumBubbleDrawable = new ForumBubbleDrawable(topic.icon_color);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index a27daf5af4..1198e5d22f 100644
+index cfed37319d..2233c9ce67 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 @@ -385,6 +385,7 @@ import me.vkryl.core.BitwiseUtils;
@@ -119,7 +119,7 @@ index a27daf5af4..1198e5d22f 100644
  import desu.inugram.helpers.chat.ChatActionsHelper;
  import desu.inugram.helpers.chat.MentionHelper;
  import desu.inugram.helpers.search.SearchFilterHelper;
-@@ -13514,6 +13515,17 @@ public class ChatActivity extends BaseFragment implements
+@@ -13512,6 +13513,17 @@ public class ChatActivity extends BaseFragment implements
              selectionReactionsOverlay.setHiddenByScroll(true);
          }
          ChatHelper.prepareForward(hideAuthor);
@@ -137,7 +137,7 @@ index a27daf5af4..1198e5d22f 100644
          Bundle args = new Bundle();
          args.putBoolean("onlySelect", true);
          args.putInt("dialogsType", DialogsActivity.DIALOGS_TYPE_FORWARD);
-@@ -36482,6 +36494,9 @@ public class ChatActivity extends BaseFragment implements
+@@ -36464,6 +36476,9 @@ public class ChatActivity extends BaseFragment implements
                      selectedObjectGroup = null;
                      return;
                  }
@@ -164,7 +164,7 @@ index fa57fff17b..740762c396 100644
              args.putBoolean("onlySelect", true);
              args.putInt("dialogsType", DialogsActivity.DIALOGS_TYPE_FORWARD);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
-index 340d6b9c37..2f536f395c 100644
+index fbeb01a953..2d7b9ca418 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
 @@ -94,6 +94,8 @@ import org.telegram.tgnet.TLObject;

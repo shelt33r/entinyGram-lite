@@ -78,7 +78,7 @@ index f4eb90e766..7117b742b3 100644
              computeViewRect(icon, tmpRect);
              final float s = 1f - 0.15f * Utilities.clamp01(cm / fadeEnd);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
-index caf7e24660..cf354023d9 100644
+index 418864ccdd..fcc04baf7f 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
 @@ -3291,7 +3291,7 @@ public class ChatActivityEnterView extends FrameLayout implements
@@ -234,7 +234,7 @@ index caf7e24660..cf354023d9 100644
              recordPanel.setVisibility(GONE);
          }
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
-index 93426d362d..00866e2da4 100644
+index 9e594beb14..a39f58a42c 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 @@ -6873,7 +6873,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.

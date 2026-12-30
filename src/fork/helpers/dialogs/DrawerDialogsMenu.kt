@@ -61,9 +61,6 @@ internal object DrawerDialogsMenu {
                 DialogsMenuConfig.Item.CLEAR_CACHE -> io.add(R.drawable.entiny_trash, getString(R.string.InuClearCache)) {
                     showClearCacheOptions(instance)
                 }
-                DialogsMenuConfig.Item.FEED -> io.add(R.drawable.msg_channel, getString(R.string.NewsTitle)) {
-                    instance.presentFragment(desu.inugram.helpers.feed.FeedHelper.openFeed(false))
-                }
                 DialogsMenuConfig.Item.GHOST_MODE -> {
                     val isGhostOn = GhostHelper.isGhostActive()
                     io.add(if (isGhostOn) R.drawable.inu_ghost_filled else R.drawable.inu_ghost, getString(R.string.InuGhostMode)) {

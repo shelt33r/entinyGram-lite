@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java b/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
-index 61dd6e72c6..0e763e8414 100644
+index a6a7e28342..37db7ab5d5 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
 @@ -5199,20 +5199,21 @@ public class MediaController implements AudioManager.OnAudioFocusChangeListener,
@@ -165,10 +165,10 @@ index 61dd6e72c6..0e763e8414 100644
  
      public static void saveFile(String fullPath, Context context, final int type, final String name, final String mime) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 1fee89a503..d47653d31e 100644
+index 06de21a7fc..f79838c348 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -36287,7 +36287,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -36282,7 +36282,7 @@ public class ChatActivity extends BaseFragment implements
          inu_saveMessageToGallery(currentAccount, getParentActivity(), messageObject);
      }
  
@@ -177,7 +177,7 @@ index 1fee89a503..d47653d31e 100644
          String path = messageObject.messageOwner.attachPath;
          if (!TextUtils.isEmpty(path)) {
              File temp = new File(path);
-@@ -36320,7 +36320,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -36315,7 +36315,7 @@ public class ChatActivity extends BaseFragment implements
              }
          }
          if (TextUtils.isEmpty(path)) {
@@ -186,7 +186,7 @@ index 1fee89a503..d47653d31e 100644
          }
          if (messageObject.isLivePhoto()) {
              final TLRPC.Document videoDoc = MessageObject.getMedia(messageObject.messageOwner) != null
-@@ -36338,7 +36338,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -36333,7 +36333,7 @@ public class ChatActivity extends BaseFragment implements
              }
              if (!TextUtils.isEmpty(videoPath)) {
                  MediaController.saveFile(path, videoPath, parentActivity, null);
@@ -195,7 +195,7 @@ index 1fee89a503..d47653d31e 100644
              }
          }
          if (messageObject.isRoundVideo()) {
-@@ -36352,6 +36352,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -36347,6 +36347,7 @@ public class ChatActivity extends BaseFragment implements
              return true;
          }
          MediaController.saveFile(path, parentActivity, messageObject.isVideo() ? 1 : 0, desu.inugram.helpers.media.SavedMediaNameHelper.name(messageObject, path, null, messageObject.isVideo()), null);
@@ -203,7 +203,7 @@ index 1fee89a503..d47653d31e 100644
      }
  
      public void processSelectedOption(int option) {
-@@ -36477,6 +36478,9 @@ public class ChatActivity extends BaseFragment implements
+@@ -36472,6 +36473,9 @@ public class ChatActivity extends BaseFragment implements
                      selectedObjectToEditCaption = null;
                      return;
                  }
@@ -213,7 +213,7 @@ index 1fee89a503..d47653d31e 100644
                  if (selectedObjectGroup != null) {
                      int filesAmount = selectedObjectGroup.messages.size();
                      boolean allPhotos = true, allVideos = true;
-@@ -36805,6 +36809,14 @@ public class ChatActivity extends BaseFragment implements
+@@ -36800,6 +36804,14 @@ public class ChatActivity extends BaseFragment implements
                              path = f.getPath();
                          }
                      }
@@ -228,7 +228,7 @@ index 1fee89a503..d47653d31e 100644
                      MediaController.saveFile(path, getParentActivity(), 2, desu.inugram.helpers.media.SavedMediaNameHelper.name(selectedObject, path, fileName, false), selectedObject.getDocument() != null ? selectedObject.getDocument().mime_type : "", uri -> {
                          if (getParentActivity() == null) {
                              return;
-@@ -49170,6 +49182,13 @@ public class ChatActivity extends BaseFragment implements
+@@ -49164,6 +49176,13 @@ public class ChatActivity extends BaseFragment implements
                              items.add(LocaleController.getString(R.string.SaveToDownloads));
                              options.add(OPTION_SAVE_TO_DOWNLOADS_OR_MUSIC);
                              icons.add(R.drawable.msg_download);

@@ -499,8 +499,6 @@ object InuConfig {
     @JvmField val HIDE_SEND_AS_PICKER = flag("hide_send_as_picker")
     @JvmField val SEND_TO_DISCUSS_WITHOUT_JOIN = flag("send_to_discuss_without_join")
     val TYPING_SPOOF_CHATS = strSetFlag("typing_spoof_chats", exportable = false)
-    @JvmField val CHAT_SNOWFLAKES = flag("chat_snowflakes")
-    @JvmField val ACTION_BAR_SNOWFLAKES = flag("action_bar_snowflakes")
     @JvmField val LOGS_REDACT = flag("logs_redact")
     @JvmField val CONFIRM_SEND_VOICE = flag("confirm_send_voice")
     @JvmField val STREAM_VOICE_MESSAGES = flag("stream_voice_messages")
@@ -800,8 +798,6 @@ object InuConfig {
     @JvmField val SCRIM_BLUR_STRENGTH = intFlag("scrim_blur_strength", 100)
     @JvmField val DISABLE_GLASS_GLARE = flag("disable_glass_glare")
     @JvmField val GLASS_GLARE_SOLID = flag("glass_glare_solid")
-    @JvmField val LIQUID_GLASS_ANGLE = intFlag("liquid_glass_angle", 0)
-    @JvmField val LIQUID_GLASS_INTENSITY = intFlag("liquid_glass_intensity", 75)
     @JvmField val LIQUID_GLASS_TINT = intFlag("liquid_glass_tint", 100)
     @JvmField val LIQUID_GLASS_BLUR = intFlag("liquid_glass_blur", 100)
     @JvmField val IOS_BOTTOM_BAR_TRANSPARENCY = intFlag("ios_bottom_bar_transparency", 0)
@@ -889,7 +885,6 @@ object InuConfig {
     @JvmField val FORMATTING_POPUP_ITEMS = FormattingPopupConfig("formatting_popup_items")
     @JvmField val MESSAGE_MENU_ITEMS = MessageMenuConfig("message_menu_items")
     @JvmField val MESSAGE_MENU_BOTTOM_ROW = flag("message_menu_bottom_row")
-    @JvmField val MESSAGE_MENU_CARDS = flag("message_menu_cards")
     @JvmField val MESSAGE_MENU_QUICK_ACTIONS_TOP = flag("message_menu_quick_actions_top")
     @JvmField val CHAT_MENU_ITEMS = ChatMenuConfig("chat_menu_items")
     @JvmField val PROFILE_SETTINGS_ROWS = ProfileMenuConfig("profile_settings_rows")
@@ -1302,20 +1297,6 @@ object InuConfig {
     @JvmField val SELECTION_TOP_NO_QUOTE = SelectionNoQuote("selection_top_no_quote", FORWARD_PRO_SELECTION_TOP)
     @JvmField val SELECTION_BOTTOM_NO_QUOTE = SelectionNoQuote("selection_bottom_no_quote", FORWARD_PRO_SELECTION_BOTTOM)
     @JvmField val ENABLE_LOCAL_SPEECH_TO_TEXT = flag("enable_local_speech_to_text")
-
-    class FeedModeItem : IntItem("feed_mode", TELEGRAM_NEWS) {
-        companion object {
-            const val TELEGRAM_NEWS = 0
-            const val CUSTOM = 1
-        }
-    }
-
-    @JvmField val FEED_MODE = FeedModeItem()
-    @JvmField val FEED_INCLUDE_ARCHIVED = flag("feed_include_archived")
-    @JvmField val FEED_NEWEST_ON_TOP = flag("feed_newest_on_top")
-    @JvmField val FEED_MARK_READ_ON_SCROLL = flag("feed_mark_read_on_scroll")
-    @JvmField val FEED_UNREAD_COUNTER = flag("feed_unread_counter")
-    @JvmField val FEED_CATEGORIES = strFlag("feed_categories", "{}")
 
     // entiny: Pill Stack, ported from exteraGram/exteraless -- see src/fork/helpers/pillstack/.
     @JvmField val PILL_STACK_ENABLED = flag("pill_stack_enabled")

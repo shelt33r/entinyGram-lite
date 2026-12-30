@@ -76,10 +76,10 @@ index 71abc648d8..2f2d4a8d11 100644
                              }
                          }
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 36f45b84af..11f2411805 100644
+index addf5a2430..8f430b5a65 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -25194,6 +25194,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -25189,6 +25189,7 @@ public class ChatActivity extends BaseFragment implements
          } else if (id == NotificationCenter.chatInfoCantLoad) {
              long chatId = (Long) args[0];
              if (currentChat != null && currentChat.id == chatId) {

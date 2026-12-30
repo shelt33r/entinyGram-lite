@@ -11,7 +11,7 @@ index 983156318e..2913ba5f96 100644
      public long actionDeleteGroupEventId = -1;
      public HashSet<Integer> expandedQuotes;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
-index fd505d3dbc..25a1dd719f 100644
+index b3fa39d96f..b652217032 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
 @@ -1285,6 +1285,24 @@ public class ChatMessageCell extends BaseCell implements SeekBar.SeekBarDelegate
@@ -108,10 +108,10 @@ index fd505d3dbc..25a1dd719f 100644
                      animatingLoadingProgressProgress = 0f;
                  }
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index fd206552b0..e6d9f2f4af 100644
+index 75e4af4ce3..6b5be3d13a 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -25221,11 +25221,26 @@ public class ChatActivity extends BaseFragment implements
+@@ -25216,11 +25216,26 @@ public class ChatActivity extends BaseFragment implements
          } else if (id == NotificationCenter.fileNewChunkAvailable) {
              MessageObject messageObject = (MessageObject) args[0];
              long finalSize = (Long) args[3];

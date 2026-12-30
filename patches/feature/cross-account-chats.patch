@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarLayout.java b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarLayout.java
-index 5d42b6d42e..e772b3e036 100644
+index f462c3efe5..be1b919278 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarLayout.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarLayout.java
 @@ -2097,6 +2097,7 @@ public class ActionBarLayout extends FrameLayout implements INavigationLayout, F
@@ -11,7 +11,7 @@ index 5d42b6d42e..e772b3e036 100644
          if (fragment == null || checkTransitionAnimation() || animationInProgress || startedTracking || delegate != null && check && !delegate.needPresentFragment(this, params) || !fragment.onFragmentCreate()) {
              return false;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Adapters/DialogsAdapter.java b/TMessagesProj/src/main/java/org/telegram/ui/Adapters/DialogsAdapter.java
-index eff657073a..964ac4e232 100644
+index 07de6df440..f1c35f6bf6 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Adapters/DialogsAdapter.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Adapters/DialogsAdapter.java
 @@ -111,7 +111,8 @@ public class DialogsAdapter extends RecyclerListView.SelectionAdapter implements
@@ -95,7 +95,7 @@ index eff657073a..964ac4e232 100644
              case VIEW_TYPE_DIALOG: {
                  TLGen_Dialog dialog = (TLGen_Dialog) getItem(i);
                  Object nextObject = getItem(i + 1);
-@@ -1561,7 +1596,7 @@ public class DialogsAdapter extends RecyclerListView.SelectionAdapter implements
+@@ -1560,7 +1595,7 @@ public class DialogsAdapter extends RecyclerListView.SelectionAdapter implements
                  int cellHeight = AndroidUtilities.dp(SharedConfig.useThreeLinesLayout ? 76 : 70);
                  int dialogsHeight = 0;
                  for (int i = 0; i < size; i++) {
@@ -104,7 +104,7 @@ index eff657073a..964ac4e232 100644
                          if (itemInternals.get(i).isForumCell && !collapsedView) {
                              dialogsHeight += AndroidUtilities.dp(SharedConfig.useThreeLinesLayout ? 86 : 91);
                          } else {
-@@ -1881,10 +1916,52 @@ public class DialogsAdapter extends RecyclerListView.SelectionAdapter implements
+@@ -1880,10 +1915,52 @@ public class DialogsAdapter extends RecyclerListView.SelectionAdapter implements
                  }
              }
          }
@@ -210,7 +210,7 @@ index 8bba35e4de..aa3e3eee50 100644
                      username = null;
                      savedMessages = true;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
-index 02ae236cdd..295a874a81 100644
+index 65e66c5f49..1633274388 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
 @@ -245,6 +245,11 @@ public class DialogCell extends BaseCell implements StoriesListPlaceProvider.Ava
@@ -425,7 +425,7 @@ index d25796cd01..0028d1132b 100644
  
      @Override
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
-index dffff0961b..25d01c5b0c 100644
+index 1ece4b78a2..2774c156e4 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 @@ -732,6 +732,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
@@ -486,7 +486,7 @@ index dffff0961b..25d01c5b0c 100644
  
          if (commentView != null) {
              commentView.onDestroy();
-@@ -8259,6 +8273,9 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -8258,6 +8272,9 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
          if (getParentActivity() == null) {
              return;
          }
@@ -496,7 +496,7 @@ index dffff0961b..25d01c5b0c 100644
          long dialogId = 0;
          long topicId = 0;
          int message_id = 0;
-@@ -8685,6 +8702,9 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -8684,6 +8701,9 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
          if (adapter.getItemViewType(position) == DialogsAdapter.VIEW_TYPE_FORWARD_TO_STORIES_CELL) {
              return false;
          }
@@ -506,7 +506,7 @@ index dffff0961b..25d01c5b0c 100644
  
          if (!actionBar.isActionModeShowed() && !AndroidUtilities.isTablet() && !onlySelect && view instanceof DialogCell && !getMessagesController().isForum(((DialogCell) view).getDialogId()) && !rightSlidingDialogContainer.hasFragment()) {
              DialogCell cell = (DialogCell) view;
-@@ -9009,6 +9029,10 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -9008,6 +9028,10 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
          if (hasFolders) {
              flags |= ActionBarPopupWindow.ActionBarPopupWindowLayout.FLAG_USE_SWIPEBACK;
          }
@@ -517,7 +517,7 @@ index dffff0961b..25d01c5b0c 100644
  
          final BaseFragment[] previewActivity = new BaseFragment[1];
          previewMenu[0] = new ActionBarPopupWindow.ActionBarPopupWindowLayout(getParentActivity(), R.drawable.popup_fixed_alert4, getResourceProvider(), flags);
-@@ -9023,6 +9047,9 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -9022,6 +9046,9 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
              );
              previewMenu[0].addView(addToFolderItem);
              previewMenu[0].getSwipeBack().setOnHeightUpdateListener(height -> {
@@ -527,7 +527,7 @@ index dffff0961b..25d01c5b0c 100644
                  if (previewActivity[0] == null || previewActivity[0].getFragmentView() == null || !previewActivity[0].isInPreviewMode()) {
                      return;
                  }
-@@ -9221,6 +9248,10 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -9220,6 +9247,10 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
              previewMenu[0].addView(muteItem);
          }
  
@@ -538,7 +538,7 @@ index dffff0961b..25d01c5b0c 100644
          if (!isCommunityCell) {
              ActionBarMenuSubItem deleteItem = new ActionBarMenuSubItem(getParentActivity(), false, true);
              deleteItem.setIconColor(getThemedColor(Theme.key_text_RedRegular));
-@@ -9385,7 +9416,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -9384,7 +9415,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
          fragmentView.invalidate();
      }
  

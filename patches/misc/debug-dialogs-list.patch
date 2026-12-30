@@ -11,7 +11,7 @@ index 16a36ca785..5c649d96e3 100644
          selectedDialogFilter[index] = filter;
          if (selectedDialogFilter[index == 0 ? 1 : 0] == filter) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Adapters/DialogsAdapter.java b/TMessagesProj/src/main/java/org/telegram/ui/Adapters/DialogsAdapter.java
-index 964ac4e232..33e58aa97b 100644
+index f1c35f6bf6..793e3c8391 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Adapters/DialogsAdapter.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Adapters/DialogsAdapter.java
 @@ -614,8 +614,10 @@ public class DialogsAdapter extends RecyclerListView.SelectionAdapter implements
@@ -48,7 +48,7 @@ index 964ac4e232..33e58aa97b 100644
  
  
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
-index edd4c05bfd..ef1a35863f 100644
+index f8db899143..93a2610471 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 @@ -2217,6 +2217,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
@@ -59,7 +59,7 @@ index edd4c05bfd..ef1a35863f 100644
          }
  
          @Override
-@@ -7192,6 +7193,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -7191,6 +7192,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
          viewPages[a].dialogsAdapter.setDialogsType(viewPages[a].dialogsType);
          viewPages[a].layoutManager.scrollToPositionWithOffset(viewPages[a].dialogsType == DIALOGS_TYPE_DEFAULT && hasHiddenArchive() && viewPages[a].archivePullViewState == ARCHIVE_ITEM_STATE_HIDDEN ? 1 : 0, (int) scrollYOffset);
          checkListLoad(viewPages[a]);

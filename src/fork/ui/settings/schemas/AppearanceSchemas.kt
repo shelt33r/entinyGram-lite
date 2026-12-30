@@ -128,12 +128,6 @@ internal object AppearanceSchemas {
                         }
                     },
                 )
-                boolGroup(
-                    "snowflakes", R.string.InuSnowflakes,
-                    R.string.InuChatSnowflakes to InuConfig.CHAT_SNOWFLAKES,
-                    R.string.InuActionBarSnowflakes to InuConfig.ACTION_BAR_SNOWFLAKES,
-                    onChange = { page, _ -> page.showRestartBulletin() },
-                )
             }
             section(R.string.InuTypographyAndIcons) {
                 link(R.string.InuFonts, R.drawable.entiny_fonts, slug = "font") { FontsSettingsActivity() }
@@ -163,8 +157,6 @@ internal object AppearanceSchemas {
                     value = { ScreenSettingsHelpers.glassGlareLabel() },
                     click = { page, _ -> ScreenSettingsHelpers.showGlassGlare(page) },
                 )
-                custom("liquid-glass-angle", R.string.InuLiquidGlassAngle, build = { page, id -> ScreenSettingsHelpers.glassSliderItem(page, id, R.string.InuLiquidGlassAngle, InuConfig.LIQUID_GLASS_ANGLE, 0..360, "°") })
-                custom("liquid-glass-intensity", R.string.InuLiquidGlassIntensity, build = { page, id -> ScreenSettingsHelpers.glassSliderItem(page, id, R.string.InuLiquidGlassIntensity, InuConfig.LIQUID_GLASS_INTENSITY, 0..150) })
                 custom("liquid-glass-tint", R.string.InuLiquidGlassTint, build = { page, id -> ScreenSettingsHelpers.glassSliderItem(page, id, R.string.InuLiquidGlassTint, InuConfig.LIQUID_GLASS_TINT, 0..100) })
                 custom("liquid-glass-blur", R.string.InuLiquidGlassBlur, build = { page, id -> ScreenSettingsHelpers.glassSliderItem(page, id, R.string.InuLiquidGlassBlur, InuConfig.LIQUID_GLASS_BLUR, 10..200) })
                 button(

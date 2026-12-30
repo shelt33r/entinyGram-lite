@@ -1,8 +1,8 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/MessagesStorage.java b/TMessagesProj/src/main/java/org/telegram/messenger/MessagesStorage.java
-index a64b289cb4..683e1facbb 100644
+index a54a5c4a5b..8d0cecfb44 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/MessagesStorage.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/MessagesStorage.java
-@@ -2570,9 +2570,12 @@ public class MessagesStorage extends BaseController {
+@@ -2568,9 +2568,12 @@ public class MessagesStorage extends BaseController {
  
                      SQLitePreparedStatement state_holes = database.executeFast("REPLACE INTO messages_holes_topics VALUES(?, ?, ?, ?)");
                      SQLitePreparedStatement state_media_holes = database.executeFast("REPLACE INTO media_holes_topics VALUES(?, ?, ?, ?, ?)");
@@ -18,7 +18,7 @@ index a64b289cb4..683e1facbb 100644
                  }
              }
              resetAllUnreadCounters(false);
-@@ -2740,6 +2743,7 @@ public class MessagesStorage extends BaseController {
+@@ -2738,6 +2741,7 @@ public class MessagesStorage extends BaseController {
  
                  if (topics != null && !topics.isEmpty()) {
                      SQLiteCursor cursor2 = database.queryFinalized("SELECT mid, data, replydata FROM messages_v2 WHERE uid = " + dialogId + " AND mid IN (" + TextUtils.join(",", topMessageIds) + ")");
@@ -26,7 +26,7 @@ index a64b289cb4..683e1facbb 100644
                      while (cursor2.next()) {
                          int messageId = cursor2.intValue(0);
                          NativeByteBuffer data = cursor2.byteBufferValue(1);
-@@ -2783,7 +2787,9 @@ public class MessagesStorage extends BaseController {
+@@ -2781,7 +2785,9 @@ public class MessagesStorage extends BaseController {
                          }
                      }
  
@@ -37,7 +37,7 @@ index a64b289cb4..683e1facbb 100644
                      if (!topMessageIds.isEmpty()) {
                          cursor2 = database.queryFinalized("SELECT mid, data FROM messages_topics WHERE uid = " + dialogId + " AND mid IN (" + TextUtils.join(",", topMessageIds) + ")");
                          try {
-@@ -2810,6 +2816,8 @@ public class MessagesStorage extends BaseController {
+@@ -2808,6 +2814,8 @@ public class MessagesStorage extends BaseController {
                              }
                          } catch (Exception e) {
                              checkSQLException(e);
@@ -46,7 +46,7 @@ index a64b289cb4..683e1facbb 100644
                          }
                      }
                      for (TLRPC.TL_forumTopic topic : topics) {
-@@ -2889,18 +2897,29 @@ public class MessagesStorage extends BaseController {
+@@ -2887,18 +2895,29 @@ public class MessagesStorage extends BaseController {
                  SQLiteCursor cursor = database.queryFinalized(String.format(Locale.US, "SELECT data FROM messages_v2 WHERE uid = %s AND group_id = %s ORDER BY +date DESC, +mid DESC", topicsToUpdate.get(0).dialogId, groupId));
  
                  ArrayList<MessageObject> messageObjects = null;
@@ -86,7 +86,7 @@ index a64b289cb4..683e1facbb 100644
                  for (int k = 0; k < topicsToUpdate.size(); k++) {
                      topicsToUpdate.get(k).groupedMessages = messageObjects;
                  }
-@@ -2939,18 +2958,29 @@ public class MessagesStorage extends BaseController {
+@@ -2937,18 +2956,29 @@ public class MessagesStorage extends BaseController {
                  SQLiteCursor cursor = database.queryFinalized(String.format(Locale.US, "SELECT data FROM messages_v2 WHERE uid = %s AND group_id = %s ORDER BY +date DESC, +mid DESC", dialogId, groupId));
  
                  ArrayList<MessageObject> messageObjects = null;
@@ -126,7 +126,7 @@ index a64b289cb4..683e1facbb 100644
                  for (int k = 0; k < topicsToUpdate.size(); k++) {
                      topicsToUpdate.get(k).groupedMessages = messageObjects;
                  }
-@@ -14780,6 +14810,7 @@ public class MessagesStorage extends BaseController {
+@@ -14769,6 +14799,7 @@ public class MessagesStorage extends BaseController {
                  state_topics_update.dispose();
              }
              if (cursor != null) {
@@ -134,7 +134,7 @@ index a64b289cb4..683e1facbb 100644
                  cursor = null;
              }
              if (reportMessagesDelivery != null) {
-@@ -15256,36 +15287,16 @@ public class MessagesStorage extends BaseController {
+@@ -15245,36 +15276,16 @@ public class MessagesStorage extends BaseController {
      }
  
      public void markMessageAsSendErrorWithParams(TLRPC.Message msg, long errorAllowedPriceStars, long errorNewPriceStars) {
@@ -172,7 +172,7 @@ index a64b289cb4..683e1facbb 100644
              }
          });
      }
-@@ -18362,6 +18373,10 @@ public class MessagesStorage extends BaseController {
+@@ -18351,6 +18362,10 @@ public class MessagesStorage extends BaseController {
                      }
                      state_media.dispose();
                      state_media = null;
@@ -183,7 +183,7 @@ index a64b289cb4..683e1facbb 100644
                      if (state_webpage != null) {
                          state_webpage.dispose();
                          state_webpage = null;
-@@ -18437,6 +18452,9 @@ public class MessagesStorage extends BaseController {
+@@ -18426,6 +18441,9 @@ public class MessagesStorage extends BaseController {
                  if (state_media != null) {
                      state_media.dispose();
                  }

@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
-index ccf20af4ce..905af7384d 100644
+index b83b6e20ae..f1f3539ba2 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 @@ -913,7 +913,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
@@ -21,7 +21,7 @@ index ccf20af4ce..905af7384d 100644
                  String text = editText.getText().toString();
                  if (!text.isEmpty() || (searchViewPager != null && searchViewPager.dialogsSearchAdapter != null && searchViewPager.dialogsSearchAdapter.hasRecentSearch()) || searchFiltersWasShowed || hasStories) {
                      searchWas = true;
-@@ -9726,10 +9729,6 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -9725,10 +9728,6 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
                      }
                  }
                  fragmentView.requestLayout();
@@ -32,7 +32,7 @@ index ccf20af4ce..905af7384d 100644
              }
          });
          actionBarColorAnimator.setInterpolator(CubicBezierInterpolator.DEFAULT);
-@@ -10865,7 +10864,9 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -10864,7 +10863,9 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
              } else {
                  createActionMode(null);
              }
@@ -43,7 +43,7 @@ index ccf20af4ce..905af7384d 100644
              actionBar.setActionModeOverrideColor(getThemedColor(Theme.key_windowBackgroundWhite));
              actionBar.showActionMode();
              if (getPinnedCount() > 1) {
-@@ -14782,7 +14783,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -14779,7 +14780,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
          final float alpha = factor0 * factor1 * factor2;
  
          fragmentSearchField.setAlpha(alpha);

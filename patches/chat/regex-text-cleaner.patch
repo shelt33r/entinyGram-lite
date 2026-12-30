@@ -87,7 +87,7 @@ index 49d17c11b5..ebfc86e380 100644
          if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
              final CharSequence text = /* Build.VERSION.SDK_INT >= Build.VERSION_CODES.P ?
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java b/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
-index 485801537b..467906d086 100644
+index 30cf94f1d5..96d0367cff 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
 @@ -401,7 +401,7 @@ public class NotificationsController extends BaseController implements Notificat
@@ -254,7 +254,7 @@ index cdf5c6b20e..71a7baf341 100644
          rightDrawableHidden = false;
          if (text != null) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/AboutLinkCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/AboutLinkCell.java
-index ae2bd08ea6..d039369f90 100644
+index 1683a91be5..b2aea887e5 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/AboutLinkCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/AboutLinkCell.java
 @@ -371,6 +371,7 @@ public class AboutLinkCell extends FrameLayout implements Theme.Colorable {
@@ -322,7 +322,7 @@ index a1ce1e66bb..e3c4b3c566 100644
          final StaticLayout layout = createTextLayout(text, paint, maxWidth);
          serviceText.set(layout, text, width, dp(7) + getTextTopOffset(), maxWidth, measure, isEmojiDrawnInParent());
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
-index 0fe7a5f828..c074644724 100644
+index 67ba60aedd..11e3314c9d 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
 @@ -8287,7 +8287,7 @@ public class ChatMessageCell extends BaseCell implements SeekBar.SeekBarDelegate
@@ -415,7 +415,7 @@ index 0fe7a5f828..c074644724 100644
                          if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
                              StaticLayout.Builder slb = StaticLayout.Builder.obtain(stringFinalText, 0, stringFinalText.length(), textPaint, maxWidth)
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessagePoll.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessagePoll.java
-index c54fd8267b..4857db578c 100644
+index 1c1a2448da..fb46fdbadd 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessagePoll.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessagePoll.java
 @@ -258,7 +258,7 @@ class ChatMessagePoll {
@@ -468,7 +468,7 @@ index a58739c472..0e1aa52a92 100644
                      FileLog.e(e);
                  }
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
-index 295a874a81..fd3b30f137 100644
+index 1633274388..f60132ab97 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
 @@ -511,6 +511,11 @@ public class DialogCell extends BaseCell implements StoriesListPlaceProvider.Ava
@@ -687,7 +687,7 @@ index 8281c8bec1..9aa4e1618b 100644
  
                  h += captionTextView.getMeasuredHeight() + AndroidUtilities.dp(3);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/SharedLinkCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/SharedLinkCell.java
-index b0705a40e8..cc04961678 100644
+index c1b9067bbb..70145dbcae 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/SharedLinkCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/SharedLinkCell.java
 @@ -529,7 +529,7 @@ public class SharedLinkCell extends FrameLayout implements Theme.Colorable {
@@ -709,10 +709,10 @@ index b0705a40e8..cc04961678 100644
                      if (descriptionLayout2 != null && descriptionLayout2.getLineCount() != 0) {
                          linkY += descriptionLayout2.getLineBottom(descriptionLayout2.getLineCount() - 1) + dp(5);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 6bcb162afe..af8ba2889d 100644
+index ecb37731ee..a3558bcc2c 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -18241,6 +18241,12 @@ public class ChatActivity extends BaseFragment implements
+@@ -18239,6 +18239,12 @@ public class ChatActivity extends BaseFragment implements
          invalidateChatListViewTopPadding();
          if (!firstLoading && !paused && !inPreviewMode && (chatMode == 0 || chatMode == MODE_SUGGESTIONS) && !getMessagesController().ignoreSetOnline) {
              int scheduledRead = 0;
@@ -738,7 +738,7 @@ index 7ebbcae67f..31483e8d6e 100644
                  animated = false;
              }
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/FilterTabsView.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/FilterTabsView.java
-index 4eb6ca396e..3b4245729f 100644
+index 827d8c3e40..c442b5aaac 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/FilterTabsView.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/FilterTabsView.java
 @@ -175,7 +175,7 @@ public class FilterTabsView extends FrameLayout {

@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index baf67a7df1..1fee89a503 100644
+index 9583aef7d7..06de21a7fc 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 @@ -1733,6 +1733,7 @@ public class ChatActivity extends BaseFragment implements
@@ -10,7 +10,7 @@ index baf67a7df1..1fee89a503 100644
      public final static int delete_chat = 16;
      public final static int share_contact = 17;
      private final static int mute = 18;
-@@ -4068,6 +4069,8 @@ public class ChatActivity extends BaseFragment implements
+@@ -4066,6 +4067,8 @@ public class ChatActivity extends BaseFragment implements
                              BulletinFactory.of(ChatActivity.this).createDownloadBulletin(isMusic ? BulletinFactory.FileType.AUDIOS : BulletinFactory.FileType.UNKNOWNS, count, themeDelegate).show();
                          }
                      });
@@ -19,7 +19,7 @@ index baf67a7df1..1fee89a503 100644
                  } else if (id == chat_enc_timer) {
                      if (getParentActivity() == null) {
                          return;
-@@ -4670,6 +4673,9 @@ public class ChatActivity extends BaseFragment implements
+@@ -4668,6 +4671,9 @@ public class ChatActivity extends BaseFragment implements
              if (currentUser != null && currentUser.self && getDialogId() != UserObject.VERIFY) {
                  headerItem.lazilyAddSubItem(add_shortcut, R.drawable.msg_home, LocaleController.getString(R.string.AddShortcut));
              }

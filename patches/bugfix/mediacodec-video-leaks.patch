@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java b/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
-index 762d16e513..bb8218eaae 100644
+index a866f8a9b3..88ea60ac84 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/MediaController.java
 @@ -6886,8 +6886,8 @@ public class MediaController implements AudioManager.OnAudioFocusChangeListener,
@@ -30,10 +30,10 @@ index 762d16e513..bb8218eaae 100644
      }
  
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/camera/CameraView.java b/TMessagesProj/src/main/java/org/telegram/messenger/camera/CameraView.java
-index 1426275b0a..95da2189cc 100644
+index 6402d3f70d..e37da2949e 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/camera/CameraView.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/camera/CameraView.java
-@@ -2895,35 +2895,48 @@ public class CameraView extends FrameLayout implements TextureView.SurfaceTextur
+@@ -2894,35 +2894,48 @@ public class CameraView extends FrameLayout implements TextureView.SurfaceTextur
              if (videoEncoder != null) {
                  try {
                      videoEncoder.stop();
@@ -96,7 +96,7 @@ index 1426275b0a..95da2189cc 100644
  
              if (writingToDifferentFile) {
                  if (!fileToWrite.renameTo(videoFile)) {
-@@ -3315,12 +3328,17 @@ public class CameraView extends FrameLayout implements TextureView.SurfaceTextur
+@@ -3314,12 +3327,17 @@ public class CameraView extends FrameLayout implements TextureView.SurfaceTextur
              }
          }
  
@@ -118,7 +118,7 @@ index 1426275b0a..95da2189cc 100644
              try {
                  if (eglDisplay != EGL14.EGL_NO_DISPLAY) {
                      EGL14.eglMakeCurrent(eglDisplay, EGL14.EGL_NO_SURFACE, EGL14.EGL_NO_SURFACE, EGL14.EGL_NO_CONTEXT);
-@@ -3369,6 +3387,7 @@ public class CameraView extends FrameLayout implements TextureView.SurfaceTextur
+@@ -3368,6 +3386,7 @@ public class CameraView extends FrameLayout implements TextureView.SurfaceTextur
                      } catch (Exception e) {
                          FileLog.e(e);
                          encoder.handleStopRecording(0);

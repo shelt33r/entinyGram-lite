@@ -75,7 +75,7 @@ index 00e49847c4..9e1d7c88af 100644
                      } else if (iconRes != 0) {
                          botButton.iconDrawable = cell.getResources().getDrawable(iconRes);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
-index d10bf62aed..d77299280d 100644
+index 1c6dbdafda..ac44327f8f 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/ChatMessageCell.java
 @@ -6605,6 +6605,9 @@ public class ChatMessageCell extends BaseCell implements SeekBar.SeekBarDelegate
@@ -133,10 +133,10 @@ index b21d909f6e..a1cfa428b5 100644
  
      public boolean supportChangeAnimation() {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
-index 869d51f991..49aa2d13b1 100644
+index 97f047e4fb..98e39609b1 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
-@@ -6693,12 +6693,23 @@ public class DialogCell extends BaseCell implements StoriesListPlaceProvider.Ava
+@@ -6691,12 +6691,23 @@ public class DialogCell extends BaseCell implements StoriesListPlaceProvider.Ava
              }
          }
  

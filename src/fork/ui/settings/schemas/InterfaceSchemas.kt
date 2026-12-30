@@ -26,8 +26,7 @@ internal object InterfaceSchemas {
         section(R.string.InuLayout) {
             link(R.string.InuChatList, R.drawable.entiny_chat_list, slug = "chat-list-open") { SchemaPageActivity(DIALOGS) }
             link(R.string.InuFolders, R.drawable.entiny_folder, slug = "folders-open") { SchemaPageActivity(FOLDERS) }
-            link(R.string.InuFeed, R.drawable.entiny_chat_feed, slug = "feed-open") { FeedExcludedChannelsSettingsActivity() }
-            link(R.string.InuBottomTabs, R.drawable.entiny_dock_bottom, slug = "bottom-tabs-open") { SchemaPageActivity(BOTTOM_TABS) }
+                link(R.string.InuBottomTabs, R.drawable.entiny_dock_bottom, slug = "bottom-tabs-open") { SchemaPageActivity(BOTTOM_TABS) }
             link(R.string.InuSideMenu, R.drawable.entiny_side_menu, slug = "side-menu-open") { SchemaPageActivity(SIDE_MENU) }
         }
         section(R.string.InuCategoryAppearance) {

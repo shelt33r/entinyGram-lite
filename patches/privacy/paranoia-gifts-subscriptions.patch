@@ -21,10 +21,10 @@ index f735fed53f..a4ad729884 100644
  
      private void requestNextChatThemes(ResultCallback<Void> callback) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java b/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
-index 49aa2d13b1..7aca9d5c60 100644
+index 98e39609b1..63555e2369 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Cells/DialogCell.java
-@@ -5257,7 +5257,7 @@ public class DialogCell extends BaseCell implements StoriesListPlaceProvider.Ava
+@@ -5255,7 +5255,7 @@ public class DialogCell extends BaseCell implements StoriesListPlaceProvider.Ava
  
      public boolean drawAvatarOverlays(Canvas canvas) {
          boolean needInvalidate = false, stars = false;
@@ -34,10 +34,10 @@ index 49aa2d13b1..7aca9d5c60 100644
              float bottom =  avatarImage.getImageY2();
              float right = avatarImage.getImageX2();
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 5dfe27ca6c..7d45890d35 100644
+index 088a06c019..1b9afb685e 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -21219,7 +21219,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -21197,7 +21197,7 @@ public class ChatActivity extends BaseFragment implements
          if (avatarContainer != null) {
              avatarContainer.setCommunityItemVisible(currentChat != null && currentChat.linked_community_id != 0
                  || currentUser != null && currentUser.linked_community_id != 0);
@@ -78,7 +78,7 @@ index 8f3de2c7b0..68ab984ce0 100644
          int changed = 0;
          if (wasReordering != scrollSlidingTextTabStrip.isReordering()) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
-index c57414f4e2..37dea36954 100644
+index b39620eb93..e0a0670c8f 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 @@ -3838,7 +3838,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.

@@ -1,8 +1,8 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBar.java b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBar.java
-index 9311cb7b5e..e5004d10ad 100644
+index 2b233b2b5d..a49d348d57 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBar.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBar.java
-@@ -1961,6 +1961,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -1954,6 +1954,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
                  ellipsizeSpanAnimator.removeView(titleTextView[0]);
              }
          } else if (titleTextView[0] != null) {
@@ -10,7 +10,7 @@ index 9311cb7b5e..e5004d10ad 100644
              titleTextView[0].animate().cancel();
              if (titleTextView[1] != null) {
                  titleTextView[1].animate().cancel();
-@@ -1980,7 +1981,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -1973,7 +1974,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
              }
              overlayTitleAnimationInProgress = true;
              // the new title keeps the alpha the title had, e.g. hidden under the topics opened in the side panel
@@ -20,7 +20,7 @@ index 9311cb7b5e..e5004d10ad 100644
              titleTextView[1] = titleTextView[0];
              titleTextView[0] = tmp;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
-index 7f4b1a1706..f4f1387dba 100644
+index 61d00c4129..ab124514a5 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 @@ -1703,6 +1703,18 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.

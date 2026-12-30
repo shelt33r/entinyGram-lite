@@ -14,7 +14,7 @@ index 40846f7363..4c0db3b376 100644
          return currentSecureReasons != null && currentSecureReasons.get(window) != null;
      }
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java b/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
-index 467906d086..a14bf3eb76 100644
+index 96d0367cff..5df39f6db9 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
 @@ -397,7 +397,7 @@ public class NotificationsController extends BaseController implements Notificat
@@ -122,10 +122,10 @@ index 4f989cd9f9..206d47c044 100644
      }
  
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 412b54e149..5761285da3 100644
+index 88e2e26b02..adad6711de 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -21812,7 +21812,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -21809,7 +21809,7 @@ public class ChatActivity extends BaseFragment implements
                  final boolean spam = isSpamMarkedDialog();
                  final boolean premium = !spam && getMessagesController().isPremiumUser(currentUser);
                  final TLRPC.EmojiStatus emojiStatus = !spam && !titleEmojiStatusHidden ? currentUser.emoji_status : null;
@@ -135,7 +135,7 @@ index 412b54e149..5761285da3 100644
                  } else {
                      avatarContainer.setTitle(AndroidUtilities.removeRTL(AndroidUtilities.removeDiacritics(UserObject.getUserName(currentUser))), currentUser.scam, currentUser.fake, spam, currentUser.verified, premium, emojiStatus, animated);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
-index 25b4db8ae5..d8be3115dc 100644
+index fb36630695..ef6207f299 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 @@ -7912,6 +7912,9 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.

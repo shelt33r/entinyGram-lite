@@ -80,7 +80,7 @@ index 8de167fafe..4b1ab09dcc 100644
              if (isAnyStoryPageType(getSelectedTab()) || getSelectedTab() == TAB_BOT_PREVIEWS) {
                  if (selectedFiles[0] != null) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
-index bf0a2b9e4f..ef51c6cea9 100644
+index 221a7b0c1c..2af184c87b 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 @@ -3961,7 +3961,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.

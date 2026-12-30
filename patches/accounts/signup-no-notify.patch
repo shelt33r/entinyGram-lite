@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/LoginActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/LoginActivity.java
-index d442a5cfb2..2db6cbfae1 100644
+index f316720e10..322039bb4b 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/LoginActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/LoginActivity.java
 @@ -8290,6 +8290,7 @@ public class LoginActivity extends BaseFragment implements NotificationCenter.No

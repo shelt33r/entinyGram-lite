@@ -78,7 +78,7 @@ index 81fa663549..8fb8a84972 100644
              return;
          }
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java b/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
-index a14bf3eb76..b1ed49fc89 100644
+index 5df39f6db9..d89a7ef18e 100644
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/NotificationsController.java
 @@ -215,6 +215,9 @@ public class NotificationsController extends BaseController implements Notificat
@@ -163,10 +163,10 @@ index f62906346d..5b43a05633 100644
              return;
  
 diff --git a/TMessagesProj/src/main/java/org/telegram/messenger/voip/VoIPService.java b/TMessagesProj/src/main/java/org/telegram/messenger/voip/VoIPService.java
-index 402115c7bd..08c89b9131 100755
+index 90320bed1d..9decda6133 100755
 --- a/TMessagesProj/src/main/java/org/telegram/messenger/voip/VoIPService.java
 +++ b/TMessagesProj/src/main/java/org/telegram/messenger/voip/VoIPService.java
-@@ -5650,7 +5650,7 @@ public class VoIPService extends Service implements SensorEventListener, AudioMa
+@@ -5645,7 +5645,7 @@ public class VoIPService extends Service implements SensorEventListener, AudioMa
  			RemoteViews customView = new RemoteViews(getPackageName(), LocaleController.isRTL ? R.layout.call_notification_rtl : R.layout.call_notification);
  			customView.setTextViewText(R.id.name, name);
  			customView.setViewVisibility(R.id.subtitle, View.GONE);
@@ -176,7 +176,7 @@ index 402115c7bd..08c89b9131 100755
  				customView.setTextViewText(R.id.title, video ? LocaleController.formatString("VoipInVideoCallBrandingWithName", R.string.VoipInVideoCallBrandingWithName, ContactsController.formatName(self.first_name, self.last_name)) : LocaleController.formatString("VoipInCallBrandingWithName", R.string.VoipInCallBrandingWithName, ContactsController.formatName(self.first_name, self.last_name)));
  			} else {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/LoginActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/LoginActivity.java
-index 2db6cbfae1..257175518e 100644
+index 322039bb4b..264bfcf6f2 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/LoginActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/LoginActivity.java
 @@ -3039,6 +3039,10 @@ public class LoginActivity extends BaseFragment implements NotificationCenter.No

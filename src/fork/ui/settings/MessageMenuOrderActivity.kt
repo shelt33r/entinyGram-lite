@@ -35,14 +35,6 @@ class MessageMenuOrderActivity : MenuOrderActivity<MessageMenuConfig.Item>() {
         fillMainSection(items, adapter)
 
         items.add(UItem.asShadow(SHADOW_MID, LocaleController.getString(R.string.InuMessageMenuOrderInfoBottom)))
-        items.add(
-            mkTwoLineCheckItem(
-                CARDS_TOGGLE_ID,
-                R.string.InuMessageMenuCards,
-                R.string.InuMessageMenuCardsInfo,
-                InuConfig.MESSAGE_MENU_CARDS.value,
-            )
-        )
         items.add(UItem.asHeader(HEADER_BOTTOM, bottomGroupLabel()))
         items.add(
             mkTwoLineCheckItem(
@@ -82,11 +74,6 @@ class MessageMenuOrderActivity : MenuOrderActivity<MessageMenuConfig.Item>() {
     }
 
     override fun onClick(item: UItem, view: View, position: Int, x: Float, y: Float) {
-        if (item.id == CARDS_TOGGLE_ID) {
-            InuConfig.MESSAGE_MENU_CARDS.value = !InuConfig.MESSAGE_MENU_CARDS.value
-            listView.adapter.update(true)
-            return
-        }
         if (item.id == MASTER_TOGGLE_ID) {
             setBottomRowEnabled(!bottomEnabled())
             return

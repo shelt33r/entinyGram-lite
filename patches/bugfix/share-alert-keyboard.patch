@@ -1,8 +1,8 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 3d550e44cf..991575c73a 100644
+index 8702732482..2772c96258 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -9431,8 +9431,8 @@ public class ChatActivity extends BaseFragment implements
+@@ -9429,8 +9429,8 @@ public class ChatActivity extends BaseFragment implements
  
      @Nullable
      private WindowInsetsCompat getChatWindowInsets(@Nullable WindowInsetsCompat insets) {
@@ -13,7 +13,7 @@ index 3d550e44cf..991575c73a 100644
              // The attachment sheet owns this IME; it must not move the chat behind it.
              return new WindowInsetsCompat.Builder(insets)
                  .setInsets(WindowInsetsCompat.Type.ime(), Insets.NONE)
-@@ -9442,6 +9442,12 @@ public class ChatActivity extends BaseFragment implements
+@@ -9440,6 +9440,12 @@ public class ChatActivity extends BaseFragment implements
          return insets;
      }
  
@@ -27,7 +27,7 @@ index 3d550e44cf..991575c73a 100644
      private WindowInsetsCompat onApplyWindowInsets(@NonNull View v, @NonNull WindowInsetsCompat insets) {
          insets = getChatWindowInsets(insets);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
-index 5ed9c56418..340d6b9c37 100644
+index 2633cff25f..fbeb01a953 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
 @@ -531,7 +531,15 @@ public class ShareAlert extends BottomSheet implements NotificationCenter.Notifi

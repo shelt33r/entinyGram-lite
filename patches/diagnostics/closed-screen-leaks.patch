@@ -117,10 +117,10 @@ index d64a787780..7a2fb3ecb5 100644
              CacheImage img = imageLoadingByUrl.get(location);
              if (img == null) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarLayout.java b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarLayout.java
-index cc63847275..28f64ab72d 100644
+index c101fcbd71..65a8d76200 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarLayout.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarLayout.java
-@@ -2804,6 +2804,8 @@ public class ActionBarLayout extends FrameLayout implements INavigationLayout, F
+@@ -2801,6 +2801,8 @@ public class ActionBarLayout extends FrameLayout implements INavigationLayout, F
                  }
                  onFragmentStackChanged("closeLastFragment");
              } else {
@@ -130,7 +130,7 @@ index cc63847275..28f64ab72d 100644
                  currentFragment.onTransitionAnimationEnd(false, true);
                  previousFragment.onTransitionAnimationEnd(true, true);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarPopupWindow.java b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarPopupWindow.java
-index 2271df0bab..b991728a0b 100644
+index b7ce3676f3..9a538cad00 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarPopupWindow.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarPopupWindow.java
 @@ -192,13 +192,13 @@ public class ActionBarPopupWindow extends PopupWindow {
@@ -153,7 +153,7 @@ index 2271df0bab..b991728a0b 100644
                      if (swipeBackLayout != null) {
                          swipeBackLayout.addView(scrollView, LayoutHelper.createFrame(LayoutHelper.WRAP_CONTENT, LayoutHelper.WRAP_CONTENT, shownFromBottom ? Gravity.BOTTOM : Gravity.TOP));
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/LinkSpanDrawable.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/LinkSpanDrawable.java
-index d53e84a7e2..1eea02d687 100644
+index 4d2946409b..5c0983149a 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/LinkSpanDrawable.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/LinkSpanDrawable.java
 @@ -126,6 +126,9 @@ public class LinkSpanDrawable<S extends CharacterStyle> {
@@ -167,7 +167,7 @@ index d53e84a7e2..1eea02d687 100644
          mPathes.clear();
          mPathesCount = 0;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java b/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java
-index bf92fbd962..f291b3d317 100644
+index f42cf93be0..183bd7e4a5 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java
 @@ -1868,6 +1868,7 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
@@ -205,7 +205,7 @@ index bf92fbd962..f291b3d317 100644
              return false;
          }
  
-@@ -19281,6 +19288,13 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
+@@ -19278,6 +19285,13 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
              Instance = null;
          }
          onHideView();
@@ -219,7 +219,7 @@ index bf92fbd962..f291b3d317 100644
      }
  
      private void onPhotoClosed(PlaceProviderObject object) {
-@@ -19348,7 +19362,9 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
+@@ -19345,7 +19359,9 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
          leftBlur.destroy();
          rightImage.setImageBitmap((Bitmap) null);
          rightBlur.destroy();
@@ -229,7 +229,7 @@ index bf92fbd962..f291b3d317 100644
              animatingImageView.setImageBitmap(null);
              if (object != null && !AndroidUtilities.isTablet() && object.animatingImageView != null) {
                  object.animatingImageView.setImageBitmap(null);
-@@ -19361,13 +19377,15 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
+@@ -19358,13 +19374,15 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
                  }
              } catch (Exception e) {
                  FileLog.e(e);
@@ -247,7 +247,7 @@ index bf92fbd962..f291b3d317 100644
          if (placeProvider != null) {
              placeProvider.willHidePhotoViewer();
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
-index 7450edff64..c21e61cb54 100644
+index 4bde0c428a..eb95cfdacd 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 @@ -453,6 +453,12 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.

@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
-index bda623b262..31ecf9d5fe 100644
+index 93a2610471..8085af74ce 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/DialogsActivity.java
 @@ -2298,7 +2298,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
@@ -20,7 +20,7 @@ index bda623b262..31ecf9d5fe 100644
                      performSelectedDialogsAction(selectedDialogs, read, true, false);
                      return;
                  }
-@@ -10519,7 +10519,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
+@@ -10518,7 +10518,7 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
  
              long selectedDialog = dialog.id;
              boolean pinned = isDialogPinned(dialog);

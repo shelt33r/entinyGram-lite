@@ -18,7 +18,7 @@ index 3138488557..38c2d4c273 100644
          final desu.inugram.helpers.chat.LongCaptions.Plan inu_captionPlan = desu.inugram.helpers.chat.LongCaptions.prepare(currentAccount, sendMessageParams);
          String caption = inu_captionPlan == null ? sendMessageParams.caption : inu_captionPlan.getFirst().getText();
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
-index 3f1e957115..081dbef779 100644
+index a42ba1f64d..9af2be0553 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ShareAlert.java
 @@ -2555,6 +2555,7 @@ public class ShareAlert extends BottomSheet implements NotificationCenter.Notifi

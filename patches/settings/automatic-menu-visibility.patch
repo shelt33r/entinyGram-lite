@@ -1,5 +1,5 @@
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarMenuItem.java b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarMenuItem.java
-index f4c13d13db..f748a14147 100644
+index f646f27837..b4c5a0ee1f 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarMenuItem.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBarMenuItem.java
 @@ -183,7 +183,7 @@ public class ActionBarMenuItem extends FrameLayout {
@@ -357,10 +357,10 @@ index 5ea17379b1..5ed4a11f64 100644
          if (text != null) {
              item.textView.setText(text);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index e3dc3c81cf..99be8075f8 100644
+index 07804d3d8e..3e5f64beb6 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -10629,9 +10629,11 @@ public class ChatActivity extends BaseFragment implements
+@@ -10627,9 +10627,11 @@ public class ChatActivity extends BaseFragment implements
      private void showSidebarMenu(View button) {
          if (headerItem == null || topicsPanel == null) return;
          headerItem.prepareSubMenu();
@@ -373,7 +373,7 @@ index e3dc3c81cf..99be8075f8 100644
          for (int i = 0; i < layout.getItemsCount(); i++) {
              final View child = layout.getItemAt(i);
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
-index e8e7942e3f..caf7e24660 100644
+index 5f1e0e3eca..418864ccdd 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatActivityEnterView.java
 @@ -8193,7 +8193,7 @@ public class ChatActivityEnterView extends FrameLayout implements
@@ -492,7 +492,7 @@ index 2618b6446f..70179f972c 100644
              return this;
          }
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
-index 18829a4adb..93426d362d 100644
+index 52362840f5..9e594beb14 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ProfileActivity.java
 @@ -601,6 +601,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.

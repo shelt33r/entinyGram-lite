@@ -46,10 +46,10 @@ index 658885d09e..32ae784608 100644
                                  getMessagesStorage().getStorageQueue().postRunnable(() -> {
                                      int mode = scheduled ? ChatActivity.MODE_SCHEDULED : 0;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-index 60c3761945..d18f4dec93 100644
+index a0a09ce4d4..8bb50be817 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ChatActivity.java
-@@ -13883,6 +13883,9 @@ public class ChatActivity extends BaseFragment implements
+@@ -13866,6 +13866,9 @@ public class ChatActivity extends BaseFragment implements
                          editingMessageObject.messageOwner.invert_media = invertMedia;
                      }
                      if (button == 8 || button == 7 || button == 4 && !chatAttachAlert.getPhotoLayout().getSelectedPhotos().isEmpty()) {
@@ -59,7 +59,7 @@ index 60c3761945..d18f4dec93 100644
                          if (chatAttachAlert != null && button != 8) {
                              chatAttachAlert.dismiss(true);
                          }
-@@ -13924,6 +13927,7 @@ public class ChatActivity extends BaseFragment implements
+@@ -13907,6 +13910,7 @@ public class ChatActivity extends BaseFragment implements
                                      info.livePhotoTimestampUs = photoEntry.livePhotoTimestampUs;
                                      info.caption = photoEntry.caption != null ? photoEntry.caption.toString() : null;
                                      info.entities = photoEntry.entities;
@@ -68,7 +68,7 @@ index 60c3761945..d18f4dec93 100644
                                      info.ttl = photoEntry.ttl;
                                      info.videoEditedInfo = photoEntry.editedInfo;
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatAttachAlert.java b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatAttachAlert.java
-index dc3122e855..5e4f45081e 100644
+index 2088b1d689..e56bc49428 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatAttachAlert.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/Components/ChatAttachAlert.java
 @@ -255,6 +255,10 @@ public class ChatAttachAlert extends AttachSheetDialog implements NotificationCe
@@ -146,7 +146,7 @@ index dc3122e855..5e4f45081e 100644
          }
          if (!MessagesController.getInstance(currentAccount).premiumFeaturesBlocked() && MessagesController.getInstance(currentAccount).config.captionLengthLimitPremium.get() > codepointCount) {
 diff --git a/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java b/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java
-index f291b3d317..ec503c0c9f 100644
+index 183bd7e4a5..f1fa0a948e 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/PhotoViewer.java
 @@ -7060,6 +7060,11 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat

@@ -81,8 +81,6 @@ internal object ScreenSettingsHelpers {
         val blurChanged = InuConfig.LIQUID_GLASS_BLUR.value != InuConfig.LIQUID_GLASS_BLUR.default
         val sliders = page.peek<HashMap<InuConfig.IntItem, SliderCell>>(KEY_GLASS_SLIDERS)
         InuConfig.prefs.edit {
-            InuConfig.LIQUID_GLASS_ANGLE.unsafeSet(InuConfig.LIQUID_GLASS_ANGLE.default, this)
-            InuConfig.LIQUID_GLASS_INTENSITY.unsafeSet(InuConfig.LIQUID_GLASS_INTENSITY.default, this)
             InuConfig.LIQUID_GLASS_TINT.unsafeSet(InuConfig.LIQUID_GLASS_TINT.default, this)
             InuConfig.LIQUID_GLASS_BLUR.unsafeSet(InuConfig.LIQUID_GLASS_BLUR.default, this)
             InuConfig.IOS_BOTTOM_BAR_TRANSPARENCY.unsafeSet(InuConfig.IOS_BOTTOM_BAR_TRANSPARENCY.default, this)
