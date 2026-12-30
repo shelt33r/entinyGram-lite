@@ -38,12 +38,7 @@ object ChatHeaderThemeHelper {
     fun shouldUseLightHeaderColors(
         shouldHaveLightStatusBarIcons: Boolean,
         actionBar: ActionBar?
-    ): Boolean {
-        return shouldHaveLightStatusBarIcons
-                && actionBar != null
-                && actionBar.inu_hideChatPill()
-                && !actionBar.inu_nonIsland
-    }
+    ): Boolean = false
 
     @JvmStatic
     fun getLightHeaderColor(key: Int, defaultColor: Int): Int {

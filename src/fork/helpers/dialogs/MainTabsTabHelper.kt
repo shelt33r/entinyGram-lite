@@ -56,11 +56,6 @@ object MainTabsTabHelper {
 
     @JvmStatic
     fun flashGlint(tab: GlassTabView) {
-        if (!SharedConfig.animationsEnabled() || (Build.VERSION.SDK_INT >= 26 && !ValueAnimator.areAnimatorsEnabled())) {
-            return
-        }
-        val glint = tab.inu_glint ?: Glint(tab).also { tab.inu_glint = it }
-        glint.start()
     }
 
     @JvmStatic
