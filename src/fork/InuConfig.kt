@@ -371,6 +371,7 @@ object InuConfig {
     @JvmField val ATTACH_CAMERA_MODE = AttachCameraModeItem()
     @JvmField val GIF_SEEKBAR = flag("gif_seekbar")
     @JvmField val ALTERNATIVE_GIF_BEHAVIOR = flag("alternative_gif_behavior")
+    @JvmField val BEST_STORY_PLAYBACK = flag("best_story_playback")
     @JvmField val PLAY_ORIGINAL_VIDEO = flag("play_original_video")
     @JvmField val PLAY_VIDEO_FILES = flag("play_video_files")
     @JvmField val PLAY_ORIGINAL_VIDEO_INLINE = flag("play_original_video_inline")
@@ -810,6 +811,7 @@ object InuConfig {
     @JvmField val CHAT_VOICE_IN_ATTACH = flag("chat_voice_in_attach")
     @JvmField val CHAT_VIEWS_BOTTOM = flag("chat_views_bottom")
     @JvmField val DISABLE_CHAT_TITLE_PHONE = flag("disable_chat_title_phone")
+    @JvmField val ADVANCED_GLOBAL_SEARCH = flag("advanced_global_search")
     @JvmField val SEARCH_FROM_GLOBAL = flag("search_from_global")
     @JvmField val SEARCH_SERVER_FILTERS = flag("search_server_filters")
     @JvmField val SEARCH_JOINED_CHANNELS = flag("search_joined_channels")
@@ -869,6 +871,7 @@ object InuConfig {
     @JvmField val BUBBLE_TAILS = flag("bubble_tails")
     @JvmField val INTERACTIVE_CHAT_PREVIEW = flag("disable_chat_preview_expand")
     @JvmField val FORMATTING_POPUP = flag("formatting_popup")
+    @JvmField val FORMATTING_POPUP_TEXT = flag("formatting_popup_text")
     @JvmField val SUGGEST_CUSTOM_EMOJI_AFTER = flag("suggest_custom_emoji_after")
 
     class TextClassifierModeItem : IntItem("text_classifier_mode", IMPROVED) {
@@ -1195,6 +1198,7 @@ object InuConfig {
     @JvmField val PROXY_SUPPRESSED_BY_VPN = flag("proxy_suppressed_by_vpn", exportable = false)
     @JvmField val CLEAN_MEDIA_METADATA = flag("clean_media_metadata")
     @JvmField val RENAME_DOCUMENTS = flag("rename_documents")
+    @JvmField val BEST_STORY_POSTS = flag("best_story_posts")
     @JvmField val ALWAYS_SEND_VIDEOS_HD = flag("always_send_videos_hd")
     @JvmField val SEND_VIDEO_2K = flag("send_video_2k")
     @JvmField val PREVIEW_PRIVATE_CHANNELS = flag("preview_private_channels")

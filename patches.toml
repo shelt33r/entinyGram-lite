@@ -3505,7 +3505,7 @@ message = "Ignore stale asynchronous dialog list updates."
 [patches."media/save-photo-albums-from-cache.patch"]
 author = "Oleksii Kulinich entaytion@gmail.com"
 date = "2026-12-11T16:08:28+02:00"
-message = "Save ordinary albums from the media cache."
+message = "Save whole albums from the media viewer, downloading missing files first."
 
 [patches."storage/restore-joined-channel-dialog.patch"]
 author = "Oleksii Kulinich entaytion@gmail.com"
@@ -3981,3 +3981,18 @@ message = "Fix rewrite account and dialog scope in ChatActivityEnterView."
 author = "shelt33r shelt33r@users.noreply.github.com"
 date = "2026-12-31T01:41:55+03:00"
 message = "Hide the Gift Market row from Settings."
+
+[patches."media/story-quality.patch"]
+author = "Graveyard9988 Graveyard9988@users.noreply.github.com"
+date = "2026-12-29T23:00:00+03:30"
+message = "Offer independent story playback and posting quality controls."
+
+[patches."chat/global-message-search.patch"]
+author = "Codex codex@openai.com"
+date = "2026-12-28T21:05:42+03:30"
+message = "Apply advanced filters to main message results and page by the raw cursor."
+
+[patches."plugins/on-device-speech.patch"]
+author = "Codex codex@openai.com"
+date = "2026-12-28T09:28:43+03:30"
+message = "Expose local transcription hooks for compatible plugins."

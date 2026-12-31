@@ -940,6 +940,7 @@
     <string name="InuFormattingPopupItems">Açılır pencere düğmeleri</string>
     <string name="InuFormattingPopupItemsInfo">Yeniden sıralamak için uzun basın. Görünürlüğü değiştirmek için dokunun.</string>
     <string name="InuFormattingPopupReset">Varsayılanlara sıfırla</string>
+    <string name="InuFormattingPopupText">Simge yerine metin</string>
     <string name="InuForumSectionsCards">Forum konularında kart bölümleri</string>
     <string name="InuForwardAll">Tüm mesajları ilet</string>
     <string name="InuForwardAllConfirm">Bu sohbetteki iletilebilen her mesaj, en eskiden başlayarak 100\'lük gruplar halinde seçilen sohbetlere gider. Biraz sürebilir.</string>
@@ -2335,6 +2336,8 @@
     <string name="InuSearchFilterRound">Görüntülü Mesajlar</string>
     <string name="InuSearchFilterVideos">Videolar</string>
     <string name="InuSearchFilterVoice">Sesli Mesajlar</string>
+    <string name="InuAdvancedGlobalSearch">Ana aramada gelişmiş mesaj araması</string>
+    <string name="InuAdvancedGlobalSearchInfo">Telegram sonuçlarını süzmek için from:, type:, ext:, after:, before:, tırnak işareti veya -kelime kullanın. Büyük ve küçük harf ayrımı için case: ile başlayın. Arama teriminden sonra regex: ekleyebilirsiniz. Örnek: report regex:202[56].</string>
     <string name="InuSearchFromGlobal">Göndereni küresel olarak seç</string>
     <string name="InuSearchServerFilters">Sohbet aramasında gönderen, medya ve tarih filtrelerini sunucuda birleştir</string>
     <string name="InuSearchJoinedChannels">Kanal aramasında katıldığım kanalları göster</string>
@@ -2920,4 +2923,8 @@
     <string name="InuQuoteDeletedRepliesInfo">Saklanan silinmiş bir mesaja yanıt vermek onu alıntı olarak, iletmek ise kopya olarak gönderir.</string>
     <string name="InuTranslateSheetSwitcher">Çevirmen seçici</string>
     <string name="InuTranslateSheetSwitcherInfo">Çevirmeni seçmek için çeviri penceresinin başlığına dokunun. Kopyala düğmesi ekler.</string>
+    <string name="InuBestStoryPlayback">Hikâyeleri en yüksek kalitede oynat</string>
+    <string name="InuBestStoryPlaybackInfo">Dolaşımda bile hesabın için sunulan en iyi videoyu kullanır. Daha fazla veri tüketir.</string>
+    <string name="InuBestStoryPosts">Hikâyeleri yüksek kalitede paylaş</string>
+    <string name="InuBestStoryPostsInfo">Videolar 3 Mbps, fotoğraflar 1080 × 1920 olarak hazırlanır.</string>
 </resources>
