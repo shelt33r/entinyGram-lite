@@ -37,9 +37,7 @@ class ChatHeaderSettingsActivity : SettingsPageActivity() {
 
     override fun tabOf(itemId: Int): Int = when (itemId) {
         SECTION_CENTER_TITLES, TOGGLE_CHAT_TITLE_MARQUEE -> TAB_TITLE
-        TOGGLE_HIDE_CALL_ACTION_BUTTON, TOGGLE_NOTIFY_BELL_IN_MENU,
-        TOGGLE_UNREAD_BADGE_ON_BACK_BUTTON, TOGGLE_UNREAD_BADGE_ON_BACK_BUTTON_IOS,
-        -> TAB_ELEMENTS
+        TOGGLE_HIDE_CALL_ACTION_BUTTON, TOGGLE_NOTIFY_BELL_IN_MENU -> TAB_ELEMENTS
         else -> if (centerTitlesGroup.options.any { it.id == itemId }) TAB_TITLE else 0
     }
 
@@ -109,16 +107,6 @@ class ChatHeaderSettingsActivity : SettingsPageActivity() {
                 )
             }
         }
-        if (!InuConfig.NON_ISLAND_CHAT_ELEMENTS.value) {
-            items.add(
-                mkTwoLineCheckItem(
-                    TOGGLE_CHAT_HEADER_NO_PILL,
-                    R.string.InuChatHeaderNoPill,
-                    R.string.InuChatHeaderNoPillInfo,
-                    InuConfig.CHAT_HEADER_NO_PILL.value,
-                )
-            )
-        }
         items.add(UItem.asShadow(null))
     }
 
@@ -154,27 +142,6 @@ class ChatHeaderSettingsActivity : SettingsPageActivity() {
                 InuConfig.NOTIFY_BELL_IN_MENU.value,
             )
         )
-        items.add(UItem.asShadow(null))
-
-        items.add(UItem.asHeader(LocaleController.getString(R.string.InuFoldersUnreadCounter)))
-        items.add(
-            mkTwoLineCheckItem(
-                TOGGLE_UNREAD_BADGE_ON_BACK_BUTTON,
-                R.string.InuUnreadBadgeOnBackButton,
-                R.string.InuUnreadBadgeOnBackButtonInfo,
-                InuConfig.UNREAD_BADGE_ON_BACK_BUTTON.value,
-            )
-        )
-        if (InuConfig.UNREAD_BADGE_ON_BACK_BUTTON.value) {
-            items.add(
-                mkTwoLineCheckItem(
-                    TOGGLE_UNREAD_BADGE_ON_BACK_BUTTON_IOS,
-                    R.string.InuUnreadBadgeOnBackButtonIos,
-                    0,
-                    InuConfig.UNREAD_BADGE_ON_BACK_BUTTON_IOS.value,
-                )
-            )
-        }
         items.add(UItem.asShadow(null))
     }
 
@@ -223,23 +190,8 @@ class ChatHeaderSettingsActivity : SettingsPageActivity() {
                 refreshAll()
             }
 
-            TOGGLE_CHAT_HEADER_NO_PILL -> {
-                view.updateSettingsCheck(InuConfig.CHAT_HEADER_NO_PILL.toggle())
-                refreshAll()
-            }
-
             TOGGLE_CHAT_TITLE_MARQUEE -> {
                 view.updateSettingsCheck(InuConfig.CHAT_TITLE_MARQUEE.toggle())
-                refreshAll()
-            }
-
-            TOGGLE_UNREAD_BADGE_ON_BACK_BUTTON -> {
-                view.updateSettingsCheck(InuConfig.UNREAD_BADGE_ON_BACK_BUTTON.toggle())
-                refreshAll()
-            }
-
-            TOGGLE_UNREAD_BADGE_ON_BACK_BUTTON_IOS -> {
-                view.updateSettingsCheck(InuConfig.UNREAD_BADGE_ON_BACK_BUTTON_IOS.toggle())
                 refreshAll()
             }
 
@@ -263,10 +215,7 @@ class ChatHeaderSettingsActivity : SettingsPageActivity() {
         private val TOGGLE_IOS_CHAT_HEADER_AVATAR_SLOT = InuUtils.generateId()
         private val TOGGLE_IOS_CHAT_HEADER_AVATAR_SWAP = InuUtils.generateId()
         private val TOGGLE_IOS_CHAT_HEADER_AVATAR_STATIC = InuUtils.generateId()
-        private val TOGGLE_CHAT_HEADER_NO_PILL = InuUtils.generateId()
         private val TOGGLE_CHAT_TITLE_MARQUEE = InuUtils.generateId()
-        private val TOGGLE_UNREAD_BADGE_ON_BACK_BUTTON = InuUtils.generateId()
-        private val TOGGLE_UNREAD_BADGE_ON_BACK_BUTTON_IOS = InuUtils.generateId()
         private val SECTION_CENTER_TITLES = InuUtils.generateId()
         private val TOGGLE_HIDE_CALL_ACTION_BUTTON = InuUtils.generateId()
         private val TOGGLE_NOTIFY_BELL_IN_MENU = InuUtils.generateId()
@@ -285,13 +234,10 @@ class ChatHeaderSettingsActivity : SettingsPageActivity() {
                 SearchRegistry.Entry("ios-chat-header-avatar-slot", R.string.InuIosChatHeaderAvatarSlot, TOGGLE_IOS_CHAT_HEADER_AVATAR_SLOT),
                 SearchRegistry.Entry("ios-chat-header-avatar-swap", R.string.InuIosChatHeaderAvatarSwap, TOGGLE_IOS_CHAT_HEADER_AVATAR_SWAP),
                 SearchRegistry.Entry("ios-chat-header-avatar-static", R.string.InuIosChatHeaderAvatarStatic, TOGGLE_IOS_CHAT_HEADER_AVATAR_STATIC),
-                SearchRegistry.Entry("chat-header-no-pill", R.string.InuChatHeaderNoPill, TOGGLE_CHAT_HEADER_NO_PILL),
                 SearchRegistry.Entry("chat-title-marquee", R.string.InuChatTitleMarquee, TOGGLE_CHAT_TITLE_MARQUEE),
                 SearchRegistry.Entry("center-titles", R.string.InuCenterTitles, SECTION_CENTER_TITLES, Schemas.LEGACY_ENTRY_SLUGS["center-titles"].orEmpty()),
                 SearchRegistry.Entry("hide-call-action-button", R.string.InuHideCallActionButton, TOGGLE_HIDE_CALL_ACTION_BUTTON),
                 SearchRegistry.Entry("notify-bell-in-menu", R.string.InuNotifyBellInMenu, TOGGLE_NOTIFY_BELL_IN_MENU),
-                SearchRegistry.Entry("unread-badge-on-back-button", R.string.InuUnreadBadgeOnBackButton, TOGGLE_UNREAD_BADGE_ON_BACK_BUTTON),
-                SearchRegistry.Entry("unread-badge-on-back-button-ios", R.string.InuUnreadBadgeOnBackButtonIos, TOGGLE_UNREAD_BADGE_ON_BACK_BUTTON_IOS),
             ),
         )
     }

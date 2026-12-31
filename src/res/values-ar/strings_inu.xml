@@ -494,8 +494,6 @@
     <string name="InuChatExportVideos">الفيديوهات</string>
     <string name="InuChatExportView">عرض</string>
     <string name="InuChatExportVoice">الرسائل الصوتية</string>
-    <string name="InuChatHeaderNoPill">إخفاء خلفية الكبسولة</string>
-    <string name="InuChatHeaderNoPillInfo">إظهار العنوان والعنوان الفرعي فوق الخلفية بدون الكبسولة.</string>
     <string name="InuChatHeaderSettings">ترويسة المحادثة</string>
     <string name="InuPastePhotoInEdit">ربط الصورة الملصقة بالرسالة الجاري تعديلها فقط</string>
     <string name="InuChatInputMaxLines">الحد الأقصى لأسطر حقل المحادثة</string>
@@ -2651,9 +2649,6 @@
     <string name="InuUnlimitedPinnedChats">محادثات مثبتة غير محدودة</string>
     <string name="InuUnlimitedPinnedChatsInfo">ثبّت محادثات أكثر مما يسمح به Telegram. تبقى التثبيتات الإضافية على هذا الجهاز.</string>
     <string name="InuUnpinAction">إلغاء تثبيت الإجراء</string>
-    <string name="InuUnreadBadgeOnBackButton">إظهار عدّاد المحادثات غير المقروءة</string>
-    <string name="InuUnreadBadgeOnBackButtonInfo">يعرض عدد المحادثات غير المقروءة على زر الرجوع داخل المحادثة.</string>
-    <string name="InuUnreadBadgeOnBackButtonIos">عدّاد بأسلوب iOS</string>
     <string name="InuUnreadChatsFirstPinned">غير المقروءة أولاً بين المثبتة</string>
     <string name="InuUnreadSection">المحادثات غير المقروءة</string>
     <string name="InuUnreadChatsModeFirst">أولاً</string>

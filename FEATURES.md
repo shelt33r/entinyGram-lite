@@ -652,7 +652,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E014 | enable-premium-purchase | active | enable Premium purchase via invoice and PremiumBot |  |
 | E015 | save-deleted-all-chats | merged | save deleted messages in non-channel chats | split into focused patches (2026-08-15, bc450df86) |
 | E016 | ai-compose | active | client-side AI compose with custom endpoints |  |
-| E561 | auto-rewrite | active | show auto-rewrite on classic send buttons and let users turn it off in the chat after a failed rewrite | |
+| E561 | auto-rewrite | removed | show auto-rewrite on classic send buttons and let users turn it off in the chat after a failed rewrite | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E562 | account-queue | merged | separate translation requests, cancellations and language choices by account and chat | squashed into `translation/translator` (2026-12-20) |
 | E563 | outgoing-routing | merged | coordinate translation on send with auto-rewrite and cancel obsolete sends | squashed into `translation/input-translate` (2026-12-20) |
 | E564 | chat-controls | merged | open per-chat settings from the translation bar and show the effective service | squashed into `translation/translator` (2026-12-20) |
@@ -804,7 +804,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E157 | unified-push | active | unifiedPush as a push provider |  |
 | E158 | contacts-debug | removed | temporary contacts diagnostics | temporary diagnostics (2026-09-24, d5c254edc) |
 | E159 | diag-probes | removed | diag probes for server requests and updates | temporary diagnostics (2026-09-24, d5c254edc) |
-| E160 | liquid-glass-controls | active | add angle and intensity controls for the Liquid Glass refraction effect |  |
+| E160 | liquid-glass-controls | removed | add angle and intensity controls for the Liquid Glass refraction effect | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E161 | disable-profile-avatar-blur | removed | add a toggle to disable the profile avatar blur/frost effect | duplicate switch (2026-11-30, a41ca3381) |
 | E162 | chat-input-match-font-size | active | add a toggle to match the chat input text size to the message font size |  |
 | E163 | fix-lingering-music-notification | dropped | fix music player notification session never being released | gone after a rebase or sync (2026-10-06, e0973c903) |
@@ -878,7 +878,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E231 | concept-launcher-icons | active | launcher icons: concept set, round icon, old alias and splash theme | atomic icon switching on Android 13+ and per-icon press feedback |
 | E232 | forum-search-back | merged | forum search back | squashed into a bigger patch (2026-11-10, 6f29ed0db) |
 | E233 | topic-icon-inset | merged | topic icon inset in header | squashed into a bigger patch (2026-11-10, 6f29ed0db) |
-| E234 | no-vibration | active | disable vibration across the app |  |
+| E234 | no-vibration | removed | disable vibration across the app | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E235 | restricted-message-flag | merged | message-level noforwards respects restricted forward toggle | into content protection bypass (2026-10-20, d43c39339) |
 | E236 | many-accounts-warning | active | warn when adding more than 8 accounts |  |
 | E237 | plugins-gradle-fixes | merged | plugins gradle: AGP 9 source sets, Windows bindgen/libclang | squashed into a bigger patch (2026-10-08, 2dca54fd8) |
@@ -913,7 +913,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E266 | archive-persistence-fixes | merged | archive persistence fixes | into message persistence (2026-10-20, 653f7b3ee) |
 | E267 | local-message-edit | active | edit message text locally |  |
 | E268 | force-wallet | active | force wallet availability |  |
-| E269 | chat-snowflakes | active | honor the chat and app bar snowflake settings even in Lite Mode |  |
+| E269 | chat-snowflakes | removed | honor the chat and app bar snowflake settings even in Lite Mode | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E270 | log-redaction | merged | redact sensitive data in logs | code cleanup squash (2026-11-02, 565ebf127) |
 | E271 | folders-bottom-glass | removed | glass behind bottom folders bar | dropped in 13.2.1 rebase (2026-11-08, f452a5c3f) |
 | E272 | hide-reactions | active | hide reactions |  |
@@ -927,7 +927,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E280 | reply-quote-command-color | merged | bot command color in reply quotes; merged into reply-background (2026-12-06) |  |
 | E281 | hidden-undeletable-dialogs | merged | keep undeletable dialogs hidden | squashed into a bigger patch (2026-11-10, 6f29ed0db) |
 | E282 | next-audio-controls | active | next audio controls |  |
-| E283 | dialogs-m3-sections | active | material 3 sections in dialogs |  |
+| E283 | dialogs-m3-sections | removed | material 3 sections in dialogs | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E284 | bottom-tabs-lift | merged | raise the bottom bar and add a start tab option | squashed into `dialogs/main-tabs-separate-search` (2026-12-20) |
 | E285 | forum-m3-sections | merged | forum topic card sections | squashed into a bigger patch (2026-11-10, 6f29ed0db) |
 | E286 | saved-media-date | active | message date in saved file names |  |
@@ -1079,7 +1079,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E432 | action-button-style | merged | apply the chosen action button style to the send button, the voice button and the rich editor…; merged into ios-input-bar (2026-12-06) |  |
 | E433 | ios-header-alignment | merged | keep the iOS chat header centered through transitions | squashed into `entiny/auto-marquee` (2026-12-05); restored in E580 (2026-12-20) |
 | E434 | ios-voice-icon-state | merged | keep the voice and video icon in sync when its state is reapplied without animation; merged into ios-input-bar (2026-12-06) |  |
-| E435 | ios-tab-glint | active | flash the selected iOS tab briefly when tapped |  |
+| E435 | ios-tab-glint | removed | flash the selected iOS tab briefly when tapped | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E436 | ios-message-menu-glass | merged | make the iOS message action card easier to read | squashed into a bigger patch (2026-12-01, 0f2c59ac8) |
 | E437 | ios-glass-customization | active | apply bottom bar transparency and glass blur customization |  |
 | E438 | ios-tabs-first-folder | merged | limit the first folder action to the iOS bottom bar | squashed into `dialogs/restore-lost-hooks` (2026-12-20) |
@@ -1095,7 +1095,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E448 | message-time-size | active | let the size of the time, views and forwards in message bubbles follow a setting instead of a… |  |
 | E449 | voice-enhance | active | add platform gain and noise suppression effects to the voice recorder behind a toggle |  |
 | E450 | hide-profile-stories-tab | merged | hide the stories tab on profiles behind a toggle that is off by default | squashed into `profile/hide-profile-similar-gifts-tabs` (2026-12-16) |
-| E451 | chat-list-avatar-size | active | add a chat list avatar size slider that shrinks avatars inside their slot, default 100 percent |  |
+| E451 | chat-list-avatar-size | removed | add a chat list avatar size slider that shrinks avatars inside their slot, default 100 percent | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E452 | bottom-tabs-editor | merged | connect the bottom navigation editor and Plugins tab to the main tabs | squashed into a bigger patch (2026-12-01, 0f2c59ac8) |
 | E453 | restore-joined-channel-dialog | active | restore missing dialogs for channels the account has joined |  |
 | E454 | settings-title-lifecycle | active | cancel the settings title animation when its views are cleared |  |
@@ -1156,7 +1156,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E509 | classic-channel-button | active | restore the classic bottom button in channels |  |
 | E510 | channel-deletion-archive | merged | archive deleted posts cached in News and match deletion events to the correct channel | squashed into `archive/save-deleted-messages` (2026-12-16) |
 | E511 | stop-media-session | active | stop playback from system controls and remove the media notification when playback stops |  |
-| E512 | spring-animations | active | add an optional spring curve to shared interface transitions | one shared gate for the Animated* classes and tab strips; article viewer, action bar search and video quality chooser left stock (2026-12-16) |
+| E512 | spring-animations | removed | add an optional spring curve to shared interface transitions | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E513 | ios-recording-transitions | merged | coordinate recording controls and restore accent-colored recording waves in the iOS input bar | squashed into `chat/ios-input-bar` (2026-12-16) |
 | E514 | ignore-stale-dialog-diffs | active | discard superseded asynchronous chat-list updates in debug builds | |
 | E515 | save-photo-albums-from-cache | active | "save all" in the media viewer saves the whole album, downloading missing files first | |
@@ -1176,7 +1176,7 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E528 | poll-preview | active | prevent a second vote while previewing poll results | |
 | E529 | saved-last-seen | active | label the last known offline time when Telegram shows an approximate status | |
 | E530 | proxy-list-actions | removed | keep bulk actions in the proxy menu, import and export TXT lists and sort by ping or addition order | removed with FE152 in favor of plugins (2026-12-15) |
-| E531 | custom-feed | active | embed the custom channel feed in ChatActivity search mode with Liquid Glass support and a dual-mode switch with Telegram News | |
+| E531 | custom-feed | removed | embed the custom channel feed in ChatActivity search mode with Liquid Glass support and a dual-mode switch with Telegram News | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E532 | main-menu-visibility | active | hide the main chat list menu independently | ActionBar centering moved into E576 (2026-12-20) |
 | E533 | clean-media-metadata | active | clean uploads and video covers and bypass previously sent media when metadata removal is enabled | |
 | E534 | phone-country | active | label visible profile phone numbers by country or anonymous number | ported from [wwgtr/android](https://github.com/wwgtr/android/commit/dc79146cf0c4a28b034aec5a21a2d95340ebb18d) |
@@ -1204,8 +1204,8 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E575 | view-once-video-autoplay | merged | mark a view-once video as viewed only when opened, never during inline autoplay | squashed into `privacy/save-self-destruct` (2026-12-20) |
 | E576 | centered-action-bar-titles | active | center action bar titles on dialogs, chats and pages with badge-aware alignment | extracted from `appearance/auto-marquee` with `ActionBarTitleHelper` (2026-12-20) |
 | E577 | centered-chat-header | active | center the chat header pill and support configurable avatar placement and menu-slot avatar | extracted from `appearance/auto-marquee` with `ChatHeaderPill`, `ChatHeaderLayoutHelper`, `ChatHeaderMenuSlotHelper` (2026-12-20) |
-| E578 | chat-header-no-pill | active | hide the chat header glass pill and switch header colors on light wallpapers | extracted from `appearance/auto-marquee`, extends `ChatHeaderThemeHelper` (2026-12-20) |
-| E579 | unread-back-badge | active | show the unread chats counter on the chat header back button | extracted from `appearance/auto-marquee`, uses `UnreadBackBadgeHelper` (2026-12-20) |
+| E578 | chat-header-no-pill | removed | hide the chat header glass pill and switch header colors on light wallpapers | dropped in lite fork `8e122f59d` (2026-12-31) |
+| E579 | unread-back-badge | removed | show the unread chats counter on the chat header back button | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E580 | profile-header-transition | active | capture chat header geometry for smooth profile open and close transitions | extracted from `appearance/auto-marquee` with `ProfileHeaderTransition` (2026-12-20) |
 | E581 | chat-avatar-cutout-clip | active | clip chat avatar timer and community cutouts without saveLayer in glass headers | extracted from `appearance/auto-marquee` (2026-12-20) |
 | E582 | round-video-branding | active | brand round videos with the entinyGram icon and name |  |
@@ -1234,8 +1234,8 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | E550 | rich-forward | active | forward rich posts as a copy, media only or an edited rich post | |
 | E551 | hidden-accounts-no-trace | active | hidden accounts stay out of the badge, widgets, system accounts, call invites and login prompts | |
 | E555 | preview-fallback | active | retry the original URL once when a replacement returns no usable preview | |
-| E605 | liquid-press | active | swell and stretch round buttons under the finger, with the header glass following | |
-| E606 | message-menu-cards | active | split the message menu into separate cards that spring into place | |
+| E605 | liquid-press | removed | swell and stretch round buttons under the finger, with the header glass following | dropped in lite fork `8e122f59d` (2026-12-31) |
+| E606 | message-menu-cards | removed | split the message menu into separate cards that spring into place | dropped in lite fork `8e122f59d` (2026-12-31) |
 | E607 | keep-deleted-notifications | active | keep eligible alerts on remote deletion until read or dismissed | |
 | E609 | incognito-keyboard | active | set the no-personalized-learning flag on every text field when the toggle is on | |
 | E610 | anonymous-file-names | active | replace the upload name of photos and videos sent as files when the toggle is on | |
@@ -1791,15 +1791,15 @@ every patch that ever existed on `main`, built from git history. `E` lived in th
 | I538 | debug-dialogs-list | active | debug helpers for the dialogs list |  |
 | I539 | emoji-comment-button-over-reply | upstream | keep the comment button of emoji-only posts off the reply panel | Telegram 13.5.0 ships the fix (2026-12-30) |
 | I540 | save-uncached-media | active | save not yet downloaded media to Gallery and Downloads |  |
-| I541 | news-standalone | active | open news as a standalone page from the drawer |  |
-| I542 | news-feed-offthread-messages | active | build news feed messages off the main thread |  |
-| I543 | news-post-text-redraw | active | stop animated emoji redrawing whole news posts every frame |  |
+| I541 | news-standalone | removed | open news as a standalone page from the drawer | dropped in lite fork `8e122f59d` (2026-12-31) |
+| I542 | news-feed-offthread-messages | removed | build news feed messages off the main thread | dropped in lite fork `8e122f59d` (2026-12-31) |
+| I543 | news-post-text-redraw | removed | stop animated emoji redrawing whole news posts every frame | dropped in lite fork `8e122f59d` (2026-12-31) |
 | I544 | disable-telemetry | active | toggle to disable news read metrics and feed events |  |
 | I545 | news-remember-feed | upstream | remember the selected news feed | Telegram 13.4.6 saves the tab in News settings (2026-12-08) |
-| I546 | news-hide-tabs-on-scroll | active | hide bottom tabs while scrolling the news feed |  |
-| I547 | news-post-bottom-gap | active | fix the empty space under the newest post opened from news |  |
-| I548 | news-post-footer | active | reactions bar and comments button under expanded news posts |  |
-| I549 | news-text-action-ripple | active | stop news posts lighting up when a tap does not open them |  |
+| I546 | news-hide-tabs-on-scroll | removed | hide bottom tabs while scrolling the news feed | dropped in lite fork `8e122f59d` (2026-12-31) |
+| I547 | news-post-bottom-gap | removed | fix the empty space under the newest post opened from news | dropped in lite fork `8e122f59d` (2026-12-31) |
+| I548 | news-post-footer | removed | reactions bar and comments button under expanded news posts | dropped in lite fork `8e122f59d` (2026-12-31) |
+| I549 | news-text-action-ripple | removed | stop news posts lighting up when a tap does not open them | dropped in lite fork `8e122f59d` (2026-12-31) |
 | I550 | scheduled-overwrites-history | active | prevent scheduled messages and quick replies from overwriting chat history |  |
 | I551 | vector-long-response | upstream | decode 64-bit vector RPC responses without truncating values | Telegram 13.5.0 ships the fix (2026-12-30) |
 | I552 | forum-mark-as-read | active | mark forums with unread topics as read from the chat list |  |

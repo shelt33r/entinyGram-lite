@@ -482,8 +482,6 @@
     <string name="InuChatExportVideos">動画</string>
     <string name="InuChatExportView">表示</string>
     <string name="InuChatExportVoice">ボイスメッセージ</string>
-    <string name="InuChatHeaderNoPill">ピルの背景を非表示</string>
-    <string name="InuChatHeaderNoPillInfo">ピルなしで、タイトルとサブタイトルを壁紙の上に表示します。</string>
     <string name="InuChatHeaderSettings">チャットヘッダー</string>
     <string name="InuPastePhotoInEdit">貼り付けた写真を編集中のメッセージのみに添付</string>
     <string name="InuChatInputMaxLines">入力欄の最大行数</string>
@@ -2620,9 +2618,6 @@
     <string name="InuUnlimitedPinnedChats">無制限ピン留めチャット</string>
     <string name="InuUnlimitedPinnedChatsInfo">Telegramの上限を超えてチャットをピン留めできます。超過分はこの端末にのみ保存されます。</string>
     <string name="InuUnpinAction">アクションの固定を解除</string>
-    <string name="InuUnreadBadgeOnBackButton">未読チャットの件数を表示</string>
-    <string name="InuUnreadBadgeOnBackButtonInfo">チャット内の戻るボタンに未読チャットの件数を表示します</string>
-    <string name="InuUnreadBadgeOnBackButtonIos">iOS 風のカウンター</string>
     <string name="InuUnreadChatsFirstPinned">ピン留めの中でも未読を先頭に</string>
     <string name="InuUnreadSection">未読チャット</string>
     <string name="InuUnreadChatsModeFirst">先頭</string>

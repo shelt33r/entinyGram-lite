@@ -2,7 +2,7 @@ diff --git a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBar.jav
 index 133b3534d4..2b233b2b5d 100644
 --- a/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBar.java
 +++ b/TMessagesProj/src/main/java/org/telegram/ui/ActionBar/ActionBar.java
-@@ -212,6 +212,17 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -212,6 +212,15 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
  
      private ChatAvatarContainer chatAvatarContainer;
      public boolean doNotDrawCenterGlass;
@@ -15,12 +15,10 @@ index 133b3534d4..2b233b2b5d 100644
 +    public int inu_backPillExtra() {
 +        return 0;
 +    }
-+
-+    public desu.inugram.helpers.chat.BackButtonBadge inu_backBadge;
  
      public void setGlassOnlyBack() {
          glassOnlyBack = true;
-@@ -338,7 +349,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -338,7 +347,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
      @Override
      public boolean getMenuItemGlassRect(ActionBarMenuItem item, RectF out) {
          final int p = dp(6);
@@ -29,7 +27,7 @@ index 133b3534d4..2b233b2b5d 100644
                  && searchFactor == 0 && getActionModeFactor() == 0 && !glassDrawableMenu.getBounds().isEmpty()) {
              out.set(glassDrawableMenu.getBounds());
              out.inset(p, p);
-@@ -375,6 +386,10 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -375,6 +384,10 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
          return resourcesProvider;
      }
  
@@ -40,7 +38,7 @@ index 133b3534d4..2b233b2b5d 100644
      /** A menu growing out of the pill of the buttons takes over its glass and its buttons. */
      private boolean isMenuPillInOverlay() {
          return openMenuItem != null && openMenuItem.getParent() == menu && getMenuItemGlassRect(openMenuItem, menuItemRect);
-@@ -1597,6 +1612,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -1597,6 +1610,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
          ignoreLayoutRequest = false;
  
          setMeasuredDimension(width, actionBarHeight + (occupyStatusBar ? getStatusBarInset() : 0) + extraHeight);
@@ -48,7 +46,7 @@ index 133b3534d4..2b233b2b5d 100644
  
          int textLeft;
          if (backButtonImageView != null && backButtonImageView.getVisibility() != GONE) {
-@@ -1720,6 +1736,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -1720,6 +1734,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
  
      @Override
      protected void onLayout(boolean changed, int left, int top, int right, int bottom) {
@@ -56,7 +54,7 @@ index 133b3534d4..2b233b2b5d 100644
          int additionalTop = occupyStatusBar ? getStatusBarInset() : 0;
          if (prevWidth != getMeasuredWidth()) {
              prevWidth = getMeasuredWidth();
-@@ -1844,6 +1861,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -1844,6 +1859,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
              }
              child.layout(childLeft, childTop, childLeft + width, childTop + height);
          }
@@ -64,7 +62,7 @@ index 133b3534d4..2b233b2b5d 100644
      }
  
      public void onMenuButtonPressed() {
-@@ -2141,7 +2159,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -2141,7 +2157,7 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
                      contains |= glassDrawableMenu != null && glassDrawableMenu.getBounds().contains(x, y);
                  }
  
@@ -73,7 +71,7 @@ index 133b3534d4..2b233b2b5d 100644
                      return false;
                  }
              }
-@@ -2512,8 +2530,31 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -2512,8 +2528,31 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
          super.draw(canvas);
      }
  
@@ -105,7 +103,7 @@ index 133b3534d4..2b233b2b5d 100644
          if (drawSectionsBackground) {
              final int color = Theme.multAlpha(getThemedColor(Theme.key_windowBackgroundGray), customHeaderAlpha / 255f);
  
-@@ -2570,33 +2611,10 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
+@@ -2570,33 +2609,10 @@ public class ActionBar extends FrameLayout implements FactorAnimator.Target, The
                      glassDrawable.draw(canvas);
                  }
              } else {

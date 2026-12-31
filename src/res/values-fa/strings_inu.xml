@@ -488,8 +488,6 @@
     <string name="InuChatExportVideos">ویدیوها</string>
     <string name="InuChatExportView">مشاهده</string>
     <string name="InuChatExportVoice">پیام‌های صوتی</string>
-    <string name="InuChatHeaderNoPill">پنهان کردن پس‌زمینه قرص</string>
-    <string name="InuChatHeaderNoPillInfo">عنوان و زیرعنوان را بدون قرص روی تصویر زمینه نشان بده.</string>
     <string name="InuChatHeaderSettings">سرصفحه گفتگو</string>
     <string name="InuPastePhotoInEdit">چسباندن عکس فقط به پیام در حال ویرایش</string>
     <string name="InuChatInputMaxLines">حداکثر خطوط کادر گفتگو</string>
@@ -2636,9 +2634,6 @@
     <string name="InuUnlimitedPinnedChats">گفتگوهای سنجاق‌شده نامحدود</string>
     <string name="InuUnlimitedPinnedChatsInfo">بیش از حد مجاز تلگرام گفتگو سنجاق کنید. سنجاق‌های اضافه روی همین دستگاه می‌مانند.</string>
     <string name="InuUnpinAction">برداشتن سنجاق کنش</string>
-    <string name="InuUnreadBadgeOnBackButton">نمایش شمارنده چت‌های خوانده‌نشده</string>
-    <string name="InuUnreadBadgeOnBackButtonInfo">تعداد چت‌های خوانده‌نشده را روی دکمه بازگشت در چت نمایش می‌دهد</string>
-    <string name="InuUnreadBadgeOnBackButtonIos">شمارنده به سبک iOS</string>
     <string name="InuUnreadChatsFirstPinned">خوانده‌نشده‌ها اول در میان سنجاق‌شده‌ها</string>
     <string name="InuUnreadSection">گفتگوهای خوانده‌نشده</string>
     <string name="InuUnreadChatsModeFirst">در ابتدا</string>

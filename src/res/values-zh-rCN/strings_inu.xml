@@ -482,8 +482,6 @@
     <string name="InuChatExportVideos">视频</string>
     <string name="InuChatExportView">查看</string>
     <string name="InuChatExportVoice">语音消息</string>
-    <string name="InuChatHeaderNoPill">隐藏胶囊背景</string>
-    <string name="InuChatHeaderNoPillInfo">标题和副标题直接显示在壁纸上，不带胶囊。</string>
     <string name="InuChatHeaderSettings">聊天标题栏</string>
     <string name="InuPastePhotoInEdit">仅将粘贴的照片附加到正在编辑的消息</string>
     <string name="InuChatInputMaxLines">输入框最大行数</string>
@@ -2620,9 +2618,6 @@
     <string name="InuUnlimitedPinnedChats">无限置顶聊天</string>
     <string name="InuUnlimitedPinnedChatsInfo">可置顶超出 Telegram 限制的聊天，超出部分仅保存在本设备。</string>
     <string name="InuUnpinAction">取消固定操作</string>
-    <string name="InuUnreadBadgeOnBackButton">显示未读会话计数</string>
-    <string name="InuUnreadBadgeOnBackButtonInfo">在会话内的返回按钮上显示未读会话数量。</string>
-    <string name="InuUnreadBadgeOnBackButtonIos">iOS 风格计数器</string>
     <string name="InuUnreadChatsFirstPinned">置顶聊天中未读优先</string>
     <string name="InuUnreadSection">未读聊天</string>
     <string name="InuUnreadChatsModeFirst">优先</string>

@@ -484,8 +484,6 @@
     <string name="InuChatExportVideos">Videos</string>
     <string name="InuChatExportView">View</string>
     <string name="InuChatExportVoice">Voice messages</string>
-    <string name="InuChatHeaderNoPill">Hide pill background</string>
-    <string name="InuChatHeaderNoPillInfo">Show the title and subtitle over the wallpaper without the pill.</string>
     <string name="InuChatHeaderSettings">Chat header</string>
     <string name="InuPastePhotoInEdit">Keep pasted photos tied to the current edit</string>
     <string name="InuChatInputMaxLines">Chat input max lines</string>
@@ -2632,9 +2630,6 @@
     <string name="InuUnlimitedPinnedChats">Unlimited pinned chats</string>
     <string name="InuUnlimitedPinnedChatsInfo">Pin more chats than Telegram allows. Extra pins stay on this device.</string>
     <string name="InuUnpinAction">Unpin action</string>
-    <string name="InuUnreadBadgeOnBackButton">Show unread chats counter</string>
-    <string name="InuUnreadBadgeOnBackButtonInfo">Show the number of unread chats on the back button in a chat.</string>
-    <string name="InuUnreadBadgeOnBackButtonIos">iOS-styled counter</string>
     <string name="InuUnreadChatsFirstPinned">Unread first among pinned</string>
     <string name="InuUnreadSection">Unread chats</string>
     <string name="InuUnreadChatsModeFirst">First</string>

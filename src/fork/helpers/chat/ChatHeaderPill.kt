@@ -43,8 +43,7 @@ class ChatHeaderPill(private val bar: ActionBar) : FactorAnimator.Target {
         glassTitleRight == 0 ||
             centered != computeCentered(container) ||
             widthAnimator.isAnimating() ||
-            stockAnimatorsRunning ||
-            bar.inu_backBadge?.isMoving() == true
+            stockAnimatorsRunning
 
     fun update(
         width: Int,

@@ -55,10 +55,6 @@ object MainTabsTabHelper {
     }
 
     @JvmStatic
-    fun flashGlint(tab: GlassTabView) {
-    }
-
-    @JvmStatic
     fun setCompact(tab: GlassTabView, compact: Boolean, materialTabs: Boolean, v2: Boolean, colorSelected: Int) {
         val targetVisibility = if (compact) View.GONE else View.VISIBLE
         if (tab.textView.visibility == targetVisibility) return

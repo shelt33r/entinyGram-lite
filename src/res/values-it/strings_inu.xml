@@ -489,8 +489,6 @@
     <string name="InuChatExportVideos">Video</string>
     <string name="InuChatExportView">Visualizza</string>
     <string name="InuChatExportVoice">Messaggi vocali</string>
-    <string name="InuChatHeaderNoPill">Nascondi lo sfondo della pillola</string>
-    <string name="InuChatHeaderNoPillInfo">Mostra titolo e sottotitolo sopra lo sfondo senza la pillola.</string>
     <string name="InuChatHeaderSettings">Intestazione della chat</string>
     <string name="InuPastePhotoInEdit">Associa la foto incollata al messaggio in modifica</string>
     <string name="InuChatInputMaxLines">Righe massime del campo chat</string>
@@ -2657,9 +2655,6 @@ Anche concedendoli, un plugin può comunque:</string>
     <string name="InuUnlimitedPinnedChats">Chat fissate illimitate</string>
     <string name="InuUnlimitedPinnedChatsInfo">Fissa più chat di quante Telegram permetta. Quelle in più restano su questo dispositivo.</string>
     <string name="InuUnpinAction">Rimuovi dai fissati</string>
-    <string name="InuUnreadBadgeOnBackButton">Mostra il contatore delle chat non lette</string>
-    <string name="InuUnreadBadgeOnBackButtonInfo">Mostra il numero di chat non lette sul pulsante indietro dentro una chat.</string>
-    <string name="InuUnreadBadgeOnBackButtonIos">Contatore in stile iOS</string>
     <string name="InuUnreadChatsFirstPinned">Non letti per primi tra i fissati</string>
     <string name="InuUnreadSection">Chat non lette</string>
     <string name="InuUnreadChatsModeFirst">Per prime</string>

@@ -488,8 +488,6 @@
     <string name="InuChatExportVideos">Відео</string>
     <string name="InuChatExportView">Перегляд</string>
     <string name="InuChatExportVoice">Голосові повідомлення</string>
-    <string name="InuChatHeaderNoPill">Сховати фон пілюлі</string>
-    <string name="InuChatHeaderNoPillInfo">Показувати заголовок і підзаголовок поверх шпалер, без пілюлі.</string>
     <string name="InuChatHeaderSettings">Шапка чату</string>
     <string name="InuPastePhotoInEdit">Додавати вставлене фото лише до редагованого повідомлення</string>
     <string name="InuChatInputMaxLines">Макс. рядків поля введення</string>
@@ -2662,9 +2660,6 @@
     <string name="InuUnlimitedPinnedChats">Необмежені закріплені чати</string>
     <string name="InuUnlimitedPinnedChatsInfo">Дозволяє закріплювати більше чатів, ніж дозволяє Telegram. Зайві закріплення залишаються на пристрої.</string>
     <string name="InuUnpinAction">Відкріпити дію</string>
-    <string name="InuUnreadBadgeOnBackButton">Показати лічильник непрочитаних чатів</string>
-    <string name="InuUnreadBadgeOnBackButtonInfo">Показує кількість непрочитаних чатів на кнопці «назад» у чаті.</string>
-    <string name="InuUnreadBadgeOnBackButtonIos">Лічильник у стилі iOS</string>
     <string name="InuUnreadChatsFirstPinned">Непрочитані першими серед закріплених</string>
     <string name="InuUnreadSection">Непрочитані чати</string>
     <string name="InuUnreadChatsModeFirst">Першими</string>
