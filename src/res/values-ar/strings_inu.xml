@@ -705,13 +705,6 @@
     <string name="InuDialogsMenuOrderInfo">أعد ترتيب عناصر قائمة ☰ في شاشة المحادثات أو أخفِها. اسحب للنقل، وبدّل للإخفاء.</string>
     <string name="InuDialogsMenuReset">إعادة إلى الافتراضي</string>
     <string name="InuDialogsSections">أقسام قائمة المحادثات</string>
-    <string name="InuDialogsSectionsCards">أقسام البطاقات</string>
-    <string name="InuDialogsSectionsMargin">الهوامش الجانبية</string>
-    <string name="InuDialogsSectionsMarginLarge">كبيرة</string>
-    <string name="InuDialogsSectionsMarginMedium">متوسطة</string>
-    <string name="InuDialogsSectionsMarginNone">بلا</string>
-    <string name="InuDialogsSectionsSeparatePinned">المثبتة بشكل منفصل</string>
-    <string name="InuDialogsSectionsSeparatePinnedInfo">عرض المحادثات المثبتة والأرشيف في بطاقة مستقلة</string>
     <string name="InuDisableBgParallax">تعطيل تأثير عمق الخلفية</string>
     <string name="InuDisableBotDraftTop">إبقاء مسودات البوت في الأسفل</string>
     <string name="InuAutoInstantView">فتح المقالات تلقائيًا في العرض الفوري المحلي</string>
@@ -1205,7 +1198,6 @@
     <string name="InuIosChatsTabFirstFolder">تبويب المحادثات يعود إلى المجلد الأول</string>
     <string name="InuIosChatsTabFirstFolderInfo">النقر على تبويب المحادثات المحدد يعيد إلى المجلد الأول قبل التمرير للأعلى.</string>
     <string name="InuIosInputAppearance">المظهر (iOS)</string>
-    <string name="InuIosLiquidPress">ضغط سائل</string>
     <string name="InuIosMessageMenu">قائمة الرسائل بنمط iOS</string>
     <string name="InuIosUI">تصميم iOS</string>
     <string name="InuIosUIHint">يحوّل قائمة المحادثات والترويسة وشريط الإدخال وقائمة الرسائل والشريط السفلي إلى نمط iOS. كل خيار قابل للتبديل منفرداً.</string>

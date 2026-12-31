@@ -702,13 +702,6 @@
     <string name="InuDialogsMenuOrderInfo">Налаштування пунктів меню ☰ екрана чатів: перетягування змінює порядок, перемикач приховує.</string>
     <string name="InuDialogsMenuReset">Скинути за замовчуванням</string>
     <string name="InuDialogsSections">Секції списку чатів</string>
-    <string name="InuDialogsSectionsCards">Секції-картки</string>
-    <string name="InuDialogsSectionsMargin">Бічні відступи</string>
-    <string name="InuDialogsSectionsMarginLarge">Великі</string>
-    <string name="InuDialogsSectionsMarginMedium">Середні</string>
-    <string name="InuDialogsSectionsMarginNone">Немає</string>
-    <string name="InuDialogsSectionsSeparatePinned">Закріплені окремо</string>
-    <string name="InuDialogsSectionsSeparatePinnedInfo">Показувати закріплені чати й архів окремою карткою</string>
     <string name="InuDisableBgParallax">Вимкнути паралакс фону</string>
     <string name="InuDisableBotDraftTop">Тримати чернетки ботів знизу</string>
     <string name="InuAutoInstantView">Автоматично відкривати статті в режимі миттєвого перегляду на пристрої</string>
@@ -1202,7 +1195,6 @@
     <string name="InuIosChatsTabFirstFolder">Вкладка «Чати» повертає до першої папки</string>
     <string name="InuIosChatsTabFirstFolderInfo">Натискання на вибрану вкладку «Чати» спершу повертає до першої папки, потім прокручує вгору.</string>
     <string name="InuIosInputAppearance">Оформлення як в iOS</string>
-    <string name="InuIosLiquidPress">Пружне натискання</string>
     <string name="InuIosMessageMenu">Меню повідомлень у стилі iOS</string>
     <string name="InuIosUI">iOS-дизайн</string>
     <string name="InuIosUIHint">Перемикає список чатів, шапку, поле вводу, меню повідомлень і нижню панель у стиль iOS. Усе можна змінювати окремо.</string>

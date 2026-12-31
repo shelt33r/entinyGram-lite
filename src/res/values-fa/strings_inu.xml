@@ -699,13 +699,6 @@
     <string name="InuDialogsMenuOrderInfo">موارد منوی ☰ صفحه گفتگوها را مرتب یا پنهان کنید. برای جابه‌جایی بکشید، برای پنهان کردن کلید را تغییر دهید.</string>
     <string name="InuDialogsMenuReset">بازنشانی به پیش‌فرض</string>
     <string name="InuDialogsSections">بخش‌های فهرست گفتگو</string>
-    <string name="InuDialogsSectionsCards">بخش‌های کارتی</string>
-    <string name="InuDialogsSectionsMargin">حاشیه‌های کناری</string>
-    <string name="InuDialogsSectionsMarginLarge">بزرگ</string>
-    <string name="InuDialogsSectionsMarginMedium">متوسط</string>
-    <string name="InuDialogsSectionsMarginNone">هیچ</string>
-    <string name="InuDialogsSectionsSeparatePinned">سنجاق‌شده‌ها جدا</string>
-    <string name="InuDialogsSectionsSeparatePinnedInfo">نمایش گفتگوهای سنجاق‌شده و آرشیو در کارتی جدا</string>
     <string name="InuDisableBgParallax">غیرفعال کردن پارالاکس پس‌زمینه</string>
     <string name="InuDisableBotDraftTop">نگه داشتن پیش‌نویس ربات در پایین</string>
     <string name="InuAutoInstantView">باز کردن خودکار مقاله‌ها در نمایش فوری محلی</string>
@@ -1193,7 +1186,6 @@
     <string name="InuIosChatsTabFirstFolder">زبانه گفتگوها به پوشه اول برمی‌گردد</string>
     <string name="InuIosChatsTabFirstFolderInfo">ضربه روی زبانه گفتگوهای انتخاب‌شده، پیش از اسکرول به بالا به پوشه اول برمی‌گردد.</string>
     <string name="InuIosInputAppearance">ظاهر (iOS)</string>
-    <string name="InuIosLiquidPress">فشردن ژله‌ای</string>
     <string name="InuIosMessageMenu">منوی پیام به سبک iOS</string>
     <string name="InuIosUI">طراحی iOS</string>
     <string name="InuIosUIHint">فهرست چت، هدر، نوار ورودی، منوی پیام و نوار پایین را به سبک iOS می‌برد. هر کدام جداگانه هم قابل تغییر است.</string>

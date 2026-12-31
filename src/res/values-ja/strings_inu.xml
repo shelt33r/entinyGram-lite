@@ -694,13 +694,6 @@
     <string name="InuDialogsMenuOrderInfo">チャット画面の ☰ メニューの項目を並べ替え・非表示にできます。ドラッグで移動、スイッチで非表示。</string>
     <string name="InuDialogsMenuReset">デフォルトに戻す</string>
     <string name="InuDialogsSections">チャットリストのセクション</string>
-    <string name="InuDialogsSectionsCards">カードセクション</string>
-    <string name="InuDialogsSectionsMargin">左右の余白</string>
-    <string name="InuDialogsSectionsMarginLarge">大</string>
-    <string name="InuDialogsSectionsMarginMedium">中</string>
-    <string name="InuDialogsSectionsMarginNone">なし</string>
-    <string name="InuDialogsSectionsSeparatePinned">ピン留めを分離</string>
-    <string name="InuDialogsSectionsSeparatePinnedInfo">ピン留めしたチャットとアーカイブを別カードで表示</string>
     <string name="InuDisableBgParallax">背景パララックスを無効化</string>
     <string name="InuDisableBotDraftTop">ボットの下書きを下部に留める</string>
     <string name="InuAutoInstantView">記事を端末内でインスタントビューに自動表示</string>
@@ -1188,7 +1181,6 @@
     <string name="InuIosChatsTabFirstFolder">「チャット」タブで最初のフォルダに戻る</string>
     <string name="InuIosChatsTabFirstFolderInfo">選択中のチャットタブをタップすると、先頭へスクロールする前に最初のフォルダに戻ります。</string>
     <string name="InuIosInputAppearance">外観（iOS）</string>
-    <string name="InuIosLiquidPress">リキッドプレス</string>
     <string name="InuIosMessageMenu">iOSスタイルのメッセージメニュー</string>
     <string name="InuIosUI">iOS デザイン</string>
     <string name="InuIosUIHint">チャット一覧・ヘッダー・入力欄・メッセージメニュー・下部バーをiOS風に切り替えます。個別設定も可能です。</string>

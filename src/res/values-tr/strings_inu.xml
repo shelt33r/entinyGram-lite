@@ -694,13 +694,6 @@
     <string name="InuDialogsMenuOrderInfo">Sohbetler ekranındaki ☰ menüsü ögelerini yeniden sıralayın veya gizleyin. Taşımak için sürükleyin, gizlemek için anahtarı kapatın.</string>
     <string name="InuDialogsMenuReset">Varsayılana sıfırla</string>
     <string name="InuDialogsSections">Sohbet listesi bölümleri</string>
-    <string name="InuDialogsSectionsCards">Kart bölümleri</string>
-    <string name="InuDialogsSectionsMargin">Yan boşluklar</string>
-    <string name="InuDialogsSectionsMarginLarge">Büyük</string>
-    <string name="InuDialogsSectionsMarginMedium">Orta</string>
-    <string name="InuDialogsSectionsMarginNone">Yok</string>
-    <string name="InuDialogsSectionsSeparatePinned">Sabitlenenler ayrı</string>
-    <string name="InuDialogsSectionsSeparatePinnedInfo">Sabitlenmiş sohbetleri ve arşivi ayrı bir kartta göster</string>
     <string name="InuDisableBgParallax">Arka plan paralaks efektini devre dışı bırak</string>
     <string name="InuDisableBotDraftTop">Bot taslaklarını en altta tut</string>
     <string name="InuAutoInstantView">Makaleleri cihazda Hızlı Görünüm ile aç</string>
@@ -1191,7 +1184,6 @@
     <string name="InuIosChatsTabFirstFolder">Sohbetler sekmesi ilk klasöre döner</string>
     <string name="InuIosChatsTabFirstFolderInfo">Seçili Sohbetler sekmesine dokunmak, yukarı kaydırmadan önce ilk klasöre döner.</string>
     <string name="InuIosInputAppearance">Görünüm (iOS)</string>
-    <string name="InuIosLiquidPress">Sıvı basma</string>
     <string name="InuIosMessageMenu">iOS tarzı mesaj menüsü</string>
     <string name="InuIosUI">iOS tasarımı</string>
     <string name="InuIosUIHint">Sohbet listesi, başlık, giriş çubuğu, mesaj menüsü ve alt çubuğu iOS tarzına geçirir. Her biri ayrı da ayarlanır.</string>

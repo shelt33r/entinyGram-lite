@@ -697,13 +697,6 @@
     <string name="InuDialogsMenuOrderInfo">Reorder or hide ☰ chats-screen menu items. Drag to move, toggle to hide.</string>
     <string name="InuDialogsMenuReset">Reset to default</string>
     <string name="InuDialogsSections">Chat list sections</string>
-    <string name="InuDialogsSectionsCards">Card sections</string>
-    <string name="InuDialogsSectionsMargin">Side margins</string>
-    <string name="InuDialogsSectionsMarginLarge">Large</string>
-    <string name="InuDialogsSectionsMarginMedium">Medium</string>
-    <string name="InuDialogsSectionsMarginNone">None</string>
-    <string name="InuDialogsSectionsSeparatePinned">Pinned separately</string>
-    <string name="InuDialogsSectionsSeparatePinnedInfo">Show pinned chats and archive as their own card</string>
     <string name="InuDisableBgParallax">Disable background parallax</string>
     <string name="InuDisableBotDraftTop">Keep bot drafts at bottom</string>
     <string name="InuAutoInstantView">Automatically open articles in local Instant View</string>
@@ -1196,7 +1189,6 @@
     <string name="InuIosChatsTabFirstFolder">Chats tab returns to first folder</string>
     <string name="InuIosChatsTabFirstFolderInfo">Tapping the selected Chats tab returns to the first folder before scrolling up.</string>
     <string name="InuIosInputAppearance">Appearance (iOS)</string>
-    <string name="InuIosLiquidPress">Liquid press</string>
     <string name="InuIosMessageMenu">iOS-style message menu</string>
     <string name="InuIosUI">iOS design</string>
     <string name="InuIosUIHint">Switches chat list, header, input bar, message menu and bottom bar to iOS style. Each stays toggleable separately.</string>

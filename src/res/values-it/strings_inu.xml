@@ -710,13 +710,6 @@ Sistema: %6$s
     <string name="InuDialogsMenuOrderInfo">Riordina o nascondi le voci del menu ☰ della schermata delle chat. Trascina per spostare, usa l\'interruttore per nascondere.</string>
     <string name="InuDialogsMenuReset">Ripristina predefiniti</string>
     <string name="InuDialogsSections">Sezioni dell\'elenco chat</string>
-    <string name="InuDialogsSectionsCards">Sezioni a schede</string>
-    <string name="InuDialogsSectionsMargin">Margini laterali</string>
-    <string name="InuDialogsSectionsMarginLarge">Grande</string>
-    <string name="InuDialogsSectionsMarginMedium">Medio</string>
-    <string name="InuDialogsSectionsMarginNone">Nessuno</string>
-    <string name="InuDialogsSectionsSeparatePinned">Fissate separatamente</string>
-    <string name="InuDialogsSectionsSeparatePinnedInfo">Mostra le chat fissate e l\'archivio come scheda a sé</string>
     <string name="InuDisableBgParallax">Disattiva il parallasse dello sfondo</string>
     <string name="InuDisableBotDraftTop">Mantieni le bozze dei bot in basso</string>
     <string name="InuAutoInstantView">Apri gli articoli in Apertura rapida locale</string>
@@ -1206,7 +1199,6 @@ Tocca per personalizzare…</string>
     <string name="InuIosChatsTabFirstFolder">La scheda Chat torna alla prima cartella</string>
     <string name="InuIosChatsTabFirstFolderInfo">Toccare la scheda Chat selezionata torna alla prima cartella prima di scorrere in alto.</string>
     <string name="InuIosInputAppearance">Aspetto (iOS)</string>
-    <string name="InuIosLiquidPress">Pressione liquida</string>
     <string name="InuIosMessageMenu">Menu messaggi in stile iOS</string>
     <string name="InuIosUI">Design iOS</string>
     <string name="InuIosUIHint">Passa lista chat, intestazione, barra di input, menu messaggi e barra inferiore allo stile iOS. Ogni opzione resta separata.</string>

@@ -694,13 +694,6 @@
     <string name="InuDialogsMenuOrderInfo">重新排序或隐藏聊天列表 ☰ 菜单项。拖动移动，开关切换隐藏。</string>
     <string name="InuDialogsMenuReset">重置为默认</string>
     <string name="InuDialogsSections">聊天列表分区</string>
-    <string name="InuDialogsSectionsCards">卡片分区</string>
-    <string name="InuDialogsSectionsMargin">侧边距</string>
-    <string name="InuDialogsSectionsMarginLarge">大</string>
-    <string name="InuDialogsSectionsMarginMedium">中</string>
-    <string name="InuDialogsSectionsMarginNone">无</string>
-    <string name="InuDialogsSectionsSeparatePinned">置顶单独显示</string>
-    <string name="InuDialogsSectionsSeparatePinnedInfo">将置顶聊天和归档显示为单独的卡片</string>
     <string name="InuDisableBgParallax">禁用背景视差</string>
     <string name="InuDisableBotDraftTop">将机器人草稿保持在底部</string>
     <string name="InuAutoInstantView">自动在本机即时浏览中打开文章</string>
@@ -1188,7 +1181,6 @@
     <string name="InuIosChatsTabFirstFolder">点击聊天标签返回首个文件夹</string>
     <string name="InuIosChatsTabFirstFolderInfo">点按已选中的“聊天”标签时，先回到第一个文件夹，再滚动到顶部。</string>
     <string name="InuIosInputAppearance">外观 (iOS)</string>
-    <string name="InuIosLiquidPress">果冻按压</string>
     <string name="InuIosMessageMenu">iOS 风格消息菜单</string>
     <string name="InuIosUI">iOS 设计</string>
     <string name="InuIosUIHint">将聊天列表、顶栏、输入框、消息菜单与底栏切换为 iOS 风格，各项仍可单独开关。</string>
